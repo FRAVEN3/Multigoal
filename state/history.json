@@ -11091,9 +11091,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11127,9 +11127,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11163,9 +11163,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11199,9 +11199,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11271,9 +11271,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11307,9 +11307,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11343,9 +11343,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11551,9 +11551,9 @@
    "real": 3.48,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11587,9 +11587,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11623,8 +11623,8 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11658,9 +11658,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11694,9 +11694,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11730,9 +11730,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11784,9 +11784,9 @@
    "real": null,
    "combos": 4,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -11973,9 +11973,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -12009,9 +12009,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -12081,9 +12081,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-27",
    "status": "IN CORSO"
@@ -12340,6 +12340,644 @@
     "stagione"
    ],
    "created": "2026-11-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "3405fe7bae",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "87787663",
+     "lg": "I2",
+     "date": "2026-11-28",
+     "time": "14:00",
+     "home": "Carrarese",
+     "away": "Juve Stabia",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.852,
+     "fair": 1.17,
+     "min_odds": 1.23,
+     "real": null
+    },
+    {
+     "fx": "96191a58",
+     "lg": "I2",
+     "date": "2026-11-29",
+     "time": "14:00",
+     "home": "Modena",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8364,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "c5d6c872",
+     "lg": "SP1",
+     "date": "2026-11-30",
+     "time": "20:00",
+     "home": "Espanol",
+     "away": "Getafe",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8364,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "7fb7e9a1",
+     "lg": "P1",
+     "date": "2026-11-28",
+     "time": "15:30",
+     "home": "Moreirense",
+     "away": "Santa Clara",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8335,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    }
+   ],
+   "prob": 0.4968,
+   "fair": 2.01,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "91d0579b03",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "bd462266",
+     "lg": "P1",
+     "date": "2026-11-28",
+     "time": "18:00",
+     "home": "Academico Viseu",
+     "away": "Alverca",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8335,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    }
+   ],
+   "prob": 0.8335,
+   "fair": 1.2,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "bcc7aea95e",
+   "kind": "singola",
+   "method": "BATISTUTA",
+   "title": "Batistuta: GG-GG / GG-NG / NG-GG",
+   "descr": "Si giocano le 3 combinazioni divise (calcolatore 'Contabilizzatore')",
+   "picks": [
+    {
+     "fx": "36c877f1",
+     "lg": "N1",
+     "date": "2026-11-28",
+     "time": "17:45",
+     "home": "PSV Eindhoven",
+     "away": "Go Ahead Eagles",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4653,
+     "fair": 2.15,
+     "min_odds": 2.26,
+     "real": null
+    }
+   ],
+   "prob": 0.4653,
+   "fair": 2.15,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "cc07161e8f",
+   "kind": "singola",
+   "method": "BATISTUTA",
+   "title": "Batistuta: GG-GG / GG-NG / NG-GG",
+   "descr": "Si giocano le 3 combinazioni divise (calcolatore 'Contabilizzatore')",
+   "picks": [
+    {
+     "fx": "916fbbb8",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "13:30",
+     "home": "Feyenoord",
+     "away": "Ajax",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4653,
+     "fair": 2.15,
+     "min_odds": 2.26,
+     "real": null
+    }
+   ],
+   "prob": 0.4653,
+   "fair": 2.15,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "dd3334f9a5",
+   "kind": "sistema",
+   "method": "BATISTUTA",
+   "title": "Sistema Batistuta 2 partite × 3 combinazioni",
+   "descr": "9 colonne: GG-GG / GG-NG / NG-GG per ogni partita",
+   "picks": [
+    {
+     "fx": "bdc8a271",
+     "lg": "N1",
+     "date": "2026-11-28",
+     "time": "20:00",
+     "home": "Cambuur",
+     "away": "Sparta Rotterdam",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "21c4d346",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "11:15",
+     "home": "Den Haag",
+     "away": "Utrecht",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    }
+   ],
+   "prob": 0.2576,
+   "fair": 3.88,
+   "real": null,
+   "combos": 9,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "53deb9d8f5",
+   "kind": "sistema",
+   "method": "BATISTUTA",
+   "title": "Sistema Batistuta 3 partite × 3 combinazioni",
+   "descr": "27 colonne: GG-GG / GG-NG / NG-GG per ogni partita",
+   "picks": [
+    {
+     "fx": "bdc8a271",
+     "lg": "N1",
+     "date": "2026-11-28",
+     "time": "20:00",
+     "home": "Cambuur",
+     "away": "Sparta Rotterdam",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "21c4d346",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "11:15",
+     "home": "Den Haag",
+     "away": "Utrecht",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "2d352c6a",
+     "lg": "D1",
+     "date": "2026-11-29",
+     "time": "16:30",
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4871,
+     "fair": 2.05,
+     "min_odds": 2.16,
+     "real": null
+    }
+   ],
+   "prob": 0.1255,
+   "fair": 7.97,
+   "real": null,
+   "combos": 27,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "22a48fad03",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "8d74f2c5",
+     "lg": "T1",
+     "date": "2026-11-30",
+     "time": "18:00",
+     "home": "Besiktas",
+     "away": "Galatasaray",
+     "markets": [
+      "SC_235677"
+     ],
+     "name": "Segna Dusan Vlahovic (Besiktas)",
+     "p": 0.4855,
+     "fair": 2.06,
+     "min_odds": 2.16,
+     "real": null
+    }
+   ],
+   "prob": 0.4855,
+   "fair": 2.06,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "9d7047de85",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "ecebed66",
+     "lg": "B1",
+     "date": "2026-11-28",
+     "time": "15:00",
+     "home": "Westerlo",
+     "away": "RAAL La Louviere",
+     "markets": [
+      "SC_325949"
+     ],
+     "name": "Segna Norman Bassette (Westerlo)",
+     "p": 0.4811,
+     "fair": 2.08,
+     "min_odds": 2.18,
+     "real": null
+    }
+   ],
+   "prob": 0.4811,
+   "fair": 2.08,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "983157d6e5",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "f6365802",
+     "lg": "I1",
+     "date": "2026-11-29",
+     "time": "17:00",
+     "home": "Roma",
+     "away": "Monza",
+     "markets": [
+      "SC_259481"
+     ],
+     "name": "Segna Donyell Malen (Roma)",
+     "p": 0.5675,
+     "fair": 1.76,
+     "min_odds": 1.85,
+     "real": null
+    },
+    {
+     "fx": "10d6c3c7",
+     "lg": "SP1",
+     "date": "2026-11-28",
+     "time": "20:00",
+     "home": "Real Madrid",
+     "away": "Alaves",
+     "markets": [
+      "SC_231388"
+     ],
+     "name": "Segna Kylian Mbappé (Real Madrid)",
+     "p": 0.5411,
+     "fair": 1.85,
+     "min_odds": 1.94,
+     "real": null
+    }
+   ],
+   "prob": 0.3071,
+   "fair": 3.26,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "59dcc2f223",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "f6365802",
+     "lg": "I1",
+     "date": "2026-11-29",
+     "time": "17:00",
+     "home": "Roma",
+     "away": "Monza",
+     "markets": [
+      "SC_259481"
+     ],
+     "name": "Segna Donyell Malen (Roma)",
+     "p": 0.5675,
+     "fair": 1.76,
+     "min_odds": 1.85,
+     "real": null
+    },
+    {
+     "fx": "10d6c3c7",
+     "lg": "SP1",
+     "date": "2026-11-28",
+     "time": "20:00",
+     "home": "Real Madrid",
+     "away": "Alaves",
+     "markets": [
+      "SC_231388"
+     ],
+     "name": "Segna Kylian Mbappé (Real Madrid)",
+     "p": 0.5411,
+     "fair": 1.85,
+     "min_odds": 1.94,
+     "real": null
+    },
+    {
+     "fx": "f838ad50",
+     "lg": "I2",
+     "date": "2026-11-28",
+     "time": "16:15",
+     "home": "Vicenza",
+     "away": "Cesena",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.505,
+     "fair": 1.98,
+     "min_odds": 2.08,
+     "real": null
+    },
+    {
+     "fx": "8d74f2c5",
+     "lg": "T1",
+     "date": "2026-11-30",
+     "time": "18:00",
+     "home": "Besiktas",
+     "away": "Galatasaray",
+     "markets": [
+      "SC_235677"
+     ],
+     "name": "Segna Dusan Vlahovic (Besiktas)",
+     "p": 0.4855,
+     "fair": 2.06,
+     "min_odds": 2.16,
+     "real": null
+    }
+   ],
+   "prob": 0.7243,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "7383b288c8",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "f6365802",
+     "lg": "I1",
+     "date": "2026-11-29",
+     "time": "17:00",
+     "home": "Roma",
+     "away": "Monza",
+     "markets": [
+      "SC_259481"
+     ],
+     "name": "Segna Donyell Malen (Roma)",
+     "p": 0.5675,
+     "fair": 1.76,
+     "min_odds": 1.85,
+     "real": null
+    },
+    {
+     "fx": "10d6c3c7",
+     "lg": "SP1",
+     "date": "2026-11-28",
+     "time": "20:00",
+     "home": "Real Madrid",
+     "away": "Alaves",
+     "markets": [
+      "SC_231388"
+     ],
+     "name": "Segna Kylian Mbappé (Real Madrid)",
+     "p": 0.5411,
+     "fair": 1.85,
+     "min_odds": 1.94,
+     "real": null
+    },
+    {
+     "fx": "f838ad50",
+     "lg": "I2",
+     "date": "2026-11-28",
+     "time": "16:15",
+     "home": "Vicenza",
+     "away": "Cesena",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.505,
+     "fair": 1.98,
+     "min_odds": 2.08,
+     "real": null
+    },
+    {
+     "fx": "8d74f2c5",
+     "lg": "T1",
+     "date": "2026-11-30",
+     "time": "18:00",
+     "home": "Besiktas",
+     "away": "Galatasaray",
+     "markets": [
+      "SC_235677"
+     ],
+     "name": "Segna Dusan Vlahovic (Besiktas)",
+     "p": 0.4855,
+     "fair": 2.06,
+     "min_odds": 2.16,
+     "real": null
+    },
+    {
+     "fx": "ecebed66",
+     "lg": "B1",
+     "date": "2026-11-28",
+     "time": "15:00",
+     "home": "Westerlo",
+     "away": "RAAL La Louviere",
+     "markets": [
+      "SC_325949"
+     ],
+     "name": "Segna Norman Bassette (Westerlo)",
+     "p": 0.4811,
+     "fair": 2.08,
+     "min_odds": 2.18,
+     "real": null
+    },
+    {
+     "fx": "af0f41aa",
+     "lg": "B1",
+     "date": "2026-11-29",
+     "time": "17:30",
+     "home": "Standard",
+     "away": "Club Brugge",
+     "markets": [
+      "SC_272489"
+     ],
+     "name": "Segna Dennis Dargahi (Standard)",
+     "p": 0.4682,
+     "fair": 2.14,
+     "min_odds": 2.24,
+     "real": null
+    }
+   ],
+   "prob": 0.6717,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-28",
    "status": "IN CORSO"
   }
  ]
