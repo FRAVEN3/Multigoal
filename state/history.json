@@ -12527,9 +12527,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-28",
    "status": "IN CORSO"
@@ -12683,9 +12683,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-11-28",
    "status": "IN CORSO"
@@ -12978,6 +12978,1173 @@
     "stagione"
    ],
    "created": "2026-11-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d4fec0a1f8",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "96191a58",
+     "lg": "I2",
+     "date": "2026-11-29",
+     "time": "14:00",
+     "home": "Modena",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8364,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "c5d6c872",
+     "lg": "SP1",
+     "date": "2026-11-30",
+     "time": "20:00",
+     "home": "Espanol",
+     "away": "Getafe",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8364,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "60718bfa",
+     "lg": "F1",
+     "date": "2026-11-29",
+     "time": "19:45",
+     "home": "Lyon",
+     "away": "Monaco",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8335,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "99484f69",
+     "lg": "DNK",
+     "date": "2026-11-29",
+     "time": "17:00",
+     "home": "Silkeborg",
+     "away": "Aarhus",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8249,
+     "fair": 1.21,
+     "min_odds": 1.27,
+     "real": null
+    }
+   ],
+   "prob": 0.481,
+   "fair": 2.08,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "3e6b2623ca",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "68ed3355",
+     "lg": "AUT",
+     "date": "2026-11-29",
+     "time": "13:30",
+     "home": "Sturm Graz",
+     "away": "Tirol",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8208,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    },
+    {
+     "fx": "e1174416",
+     "lg": "E0",
+     "date": "2026-11-29",
+     "time": "12:00",
+     "home": "Everton",
+     "away": "Liverpool",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8151,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    },
+    {
+     "fx": "28dddd94",
+     "lg": "P1",
+     "date": "2026-11-29",
+     "time": "20:30",
+     "home": "Porto",
+     "away": "Sp Lisbon",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8151,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    },
+    {
+     "fx": "af650382",
+     "lg": "G1",
+     "date": "2026-11-29",
+     "time": "15:00",
+     "home": "Atromitos",
+     "away": "Panathinaikos",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8132,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    }
+   ],
+   "prob": 0.4435,
+   "fair": 2.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "816f5e6cdc",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "60718bfa",
+     "lg": "F1",
+     "date": "2026-11-29",
+     "time": "19:45",
+     "home": "Lyon",
+     "away": "Monaco",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8335,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    }
+   ],
+   "prob": 0.8335,
+   "fair": 1.2,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d302aba6fd",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "99484f69",
+     "lg": "DNK",
+     "date": "2026-11-29",
+     "time": "17:00",
+     "home": "Silkeborg",
+     "away": "Aarhus",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8249,
+     "fair": 1.21,
+     "min_odds": 1.27,
+     "real": null
+    }
+   ],
+   "prob": 0.8249,
+   "fair": 1.21,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "0b4df16f23",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "68ed3355",
+     "lg": "AUT",
+     "date": "2026-11-29",
+     "time": "13:30",
+     "home": "Sturm Graz",
+     "away": "Tirol",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8208,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    }
+   ],
+   "prob": 0.8208,
+   "fair": 1.22,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "9f72f9a8b4",
+   "kind": "singola",
+   "method": "BATISTUTA",
+   "title": "Batistuta: GG-GG / GG-NG / NG-GG",
+   "descr": "Si giocano le 3 combinazioni divise (calcolatore 'Contabilizzatore')",
+   "picks": [
+    {
+     "fx": "1f5143ae",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "19:00",
+     "home": "Nijmegen",
+     "away": "Twente",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4653,
+     "fair": 2.15,
+     "min_odds": 2.26,
+     "real": null
+    }
+   ],
+   "prob": 0.4653,
+   "fair": 2.15,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "cb67990f54",
+   "kind": "sistema",
+   "method": "BATISTUTA",
+   "title": "Sistema Batistuta 2 partite × 3 combinazioni",
+   "descr": "9 colonne: GG-GG / GG-NG / NG-GG per ogni partita",
+   "picks": [
+    {
+     "fx": "21c4d346",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "11:15",
+     "home": "Den Haag",
+     "away": "Utrecht",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "2d352c6a",
+     "lg": "D1",
+     "date": "2026-11-29",
+     "time": "16:30",
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4871,
+     "fair": 2.05,
+     "min_odds": 2.16,
+     "real": null
+    }
+   ],
+   "prob": 0.2472,
+   "fair": 4.05,
+   "real": null,
+   "combos": 9,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e4848a8d1c",
+   "kind": "sistema",
+   "method": "BATISTUTA",
+   "title": "Sistema Batistuta 3 partite × 3 combinazioni",
+   "descr": "27 colonne: GG-GG / GG-NG / NG-GG per ogni partita",
+   "picks": [
+    {
+     "fx": "21c4d346",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "11:15",
+     "home": "Den Haag",
+     "away": "Utrecht",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "2d352c6a",
+     "lg": "D1",
+     "date": "2026-11-29",
+     "time": "16:30",
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4871,
+     "fair": 2.05,
+     "min_odds": 2.16,
+     "real": null
+    },
+    {
+     "fx": "916fbbb8",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "13:30",
+     "home": "Feyenoord",
+     "away": "Ajax",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4653,
+     "fair": 2.15,
+     "min_odds": 2.26,
+     "real": null
+    }
+   ],
+   "prob": 0.115,
+   "fair": 8.69,
+   "real": null,
+   "combos": 27,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "b39856e3ba",
+   "kind": "multipla",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu multipla Under 2.5",
+   "descr": "Partite con media Batistuta bassa, quota ~2",
+   "picks": [
+    {
+     "fx": "6231a633",
+     "lg": "E0",
+     "date": "2026-11-29",
+     "time": "14:05",
+     "home": "Sunderland",
+     "away": "Tottenham",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5909,
+     "fair": 1.69,
+     "min_odds": 1.78,
+     "real": 1.81
+    },
+    {
+     "fx": "71dbca45",
+     "lg": "SP2",
+     "date": "2026-11-29",
+     "time": "15:15",
+     "home": "Mallorca",
+     "away": "Castellon",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5745,
+     "fair": 1.74,
+     "min_odds": 1.83,
+     "real": 1.94
+    }
+   ],
+   "prob": 0.3395,
+   "fair": 2.95,
+   "real": 3.51,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "eed2bea5cb",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "71dbca45",
+     "lg": "SP2",
+     "date": "2026-11-29",
+     "time": "15:15",
+     "home": "Mallorca",
+     "away": "Castellon",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6364,
+     "fair": 1.57,
+     "min_odds": 1.65,
+     "real": null
+    }
+   ],
+   "prob": 0.6364,
+   "fair": 1.57,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d2ea18acd2",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "61095b13",
+     "lg": "SP1",
+     "date": "2026-11-29",
+     "time": "13:00",
+     "home": "Valencia",
+     "away": "Osasuna",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6339,
+     "fair": 1.58,
+     "min_odds": 1.66,
+     "real": null
+    }
+   ],
+   "prob": 0.6339,
+   "fair": 1.58,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "2aee83aab8",
+   "kind": "sistema",
+   "method": "RADUCIOIU",
+   "title": "Sistema Risultato Esatto 2 partite × 2 gruppi",
+   "descr": "4 colonne, come il foglio 'Contab Sistema RE'",
+   "picks": [
+    {
+     "fx": "57fabbc9",
+     "lg": "G1",
+     "date": "2026-11-29",
+     "time": "15:30",
+     "home": "OFI Crete",
+     "away": "Levadeiakos",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5245,
+     "fair": 1.91,
+     "min_odds": 2.0,
+     "real": null
+    },
+    {
+     "fx": "fa52629a",
+     "lg": "P1",
+     "date": "2026-11-30",
+     "time": "20:15",
+     "home": "Casa Pia",
+     "away": "Sp Braga",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5057,
+     "fair": 1.98,
+     "min_odds": 2.08,
+     "real": null
+    }
+   ],
+   "prob": 0.2652,
+   "fair": 3.77,
+   "real": null,
+   "combos": 4,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d536d15886",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "96191a58",
+     "lg": "I2",
+     "date": "2026-11-29",
+     "time": "14:00",
+     "home": "Modena",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8364,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "c5d6c872",
+     "lg": "SP1",
+     "date": "2026-11-30",
+     "time": "20:00",
+     "home": "Espanol",
+     "away": "Getafe",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8364,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "60718bfa",
+     "lg": "F1",
+     "date": "2026-11-29",
+     "time": "19:45",
+     "home": "Lyon",
+     "away": "Monaco",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8335,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "68ed3355",
+     "lg": "AUT",
+     "date": "2026-11-29",
+     "time": "13:30",
+     "home": "Sturm Graz",
+     "away": "Tirol",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8208,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    }
+   ],
+   "prob": 0.4786,
+   "fair": 2.09,
+   "real": null,
+   "combos": null,
+   "set": [
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "da1b8e9864",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "e1174416",
+     "lg": "E0",
+     "date": "2026-11-29",
+     "time": "12:00",
+     "home": "Everton",
+     "away": "Liverpool",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8151,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    },
+    {
+     "fx": "28dddd94",
+     "lg": "P1",
+     "date": "2026-11-29",
+     "time": "20:30",
+     "home": "Porto",
+     "away": "Sp Lisbon",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8151,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    },
+    {
+     "fx": "af650382",
+     "lg": "G1",
+     "date": "2026-11-29",
+     "time": "15:00",
+     "home": "Atromitos",
+     "away": "Panathinaikos",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8132,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    },
+    {
+     "fx": "1a89952e",
+     "lg": "G1",
+     "date": "2026-11-29",
+     "time": "19:00",
+     "home": "AEK",
+     "away": "PAOK",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8114,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    }
+   ],
+   "prob": 0.4384,
+   "fair": 2.28,
+   "real": null,
+   "combos": null,
+   "set": [
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "cdf93d8f84",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "e1174416",
+     "lg": "E0",
+     "date": "2026-11-29",
+     "time": "12:00",
+     "home": "Everton",
+     "away": "Liverpool",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8151,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    }
+   ],
+   "prob": 0.8151,
+   "fair": 1.23,
+   "real": null,
+   "combos": null,
+   "set": [
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "4f762c64e7",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "af0f41aa",
+     "lg": "B1",
+     "date": "2026-11-29",
+     "time": "17:30",
+     "home": "Standard",
+     "away": "Club Brugge",
+     "markets": [
+      "SC_272489"
+     ],
+     "name": "Segna Dennis Dargahi (Standard)",
+     "p": 0.4682,
+     "fair": 2.14,
+     "min_odds": 2.24,
+     "real": null
+    }
+   ],
+   "prob": 0.4682,
+   "fair": 2.14,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "2914f59d4e",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "1f5143ae",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "19:00",
+     "home": "Nijmegen",
+     "away": "Twente",
+     "markets": [
+      "SC_177042"
+     ],
+     "name": "Segna Wout Weghorst (Twente)",
+     "p": 0.4586,
+     "fair": 2.18,
+     "min_odds": 2.29,
+     "real": null
+    }
+   ],
+   "prob": 0.4586,
+   "fair": 2.18,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "879d18a3fd",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "2d352c6a",
+     "lg": "D1",
+     "date": "2026-11-29",
+     "time": "16:30",
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "markets": [
+      "SC_146804"
+     ],
+     "name": "Segna Michael Gregoritsch (Augsburg)",
+     "p": 0.4447,
+     "fair": 2.25,
+     "min_odds": 2.36,
+     "real": null
+    }
+   ],
+   "prob": 0.4447,
+   "fair": 2.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "7a0c5d53a6",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "f6365802",
+     "lg": "I1",
+     "date": "2026-11-29",
+     "time": "17:00",
+     "home": "Roma",
+     "away": "Monza",
+     "markets": [
+      "SC_259481"
+     ],
+     "name": "Segna Donyell Malen (Roma)",
+     "p": 0.5675,
+     "fair": 1.76,
+     "min_odds": 1.85,
+     "real": null
+    },
+    {
+     "fx": "8d74f2c5",
+     "lg": "T1",
+     "date": "2026-11-30",
+     "time": "18:00",
+     "home": "Besiktas",
+     "away": "Galatasaray",
+     "markets": [
+      "SC_235677"
+     ],
+     "name": "Segna Dusan Vlahovic (Besiktas)",
+     "p": 0.4855,
+     "fair": 2.06,
+     "min_odds": 2.16,
+     "real": null
+    }
+   ],
+   "prob": 0.2755,
+   "fair": 3.63,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a3515b45ed",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "f6365802",
+     "lg": "I1",
+     "date": "2026-11-29",
+     "time": "17:00",
+     "home": "Roma",
+     "away": "Monza",
+     "markets": [
+      "SC_259481"
+     ],
+     "name": "Segna Donyell Malen (Roma)",
+     "p": 0.5675,
+     "fair": 1.76,
+     "min_odds": 1.85,
+     "real": null
+    },
+    {
+     "fx": "8d74f2c5",
+     "lg": "T1",
+     "date": "2026-11-30",
+     "time": "18:00",
+     "home": "Besiktas",
+     "away": "Galatasaray",
+     "markets": [
+      "SC_235677"
+     ],
+     "name": "Segna Dusan Vlahovic (Besiktas)",
+     "p": 0.4855,
+     "fair": 2.06,
+     "min_odds": 2.16,
+     "real": null
+    },
+    {
+     "fx": "af0f41aa",
+     "lg": "B1",
+     "date": "2026-11-29",
+     "time": "17:30",
+     "home": "Standard",
+     "away": "Club Brugge",
+     "markets": [
+      "SC_272489"
+     ],
+     "name": "Segna Dennis Dargahi (Standard)",
+     "p": 0.4682,
+     "fair": 2.14,
+     "min_odds": 2.24,
+     "real": null
+    },
+    {
+     "fx": "1f5143ae",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "19:00",
+     "home": "Nijmegen",
+     "away": "Twente",
+     "markets": [
+      "SC_177042"
+     ],
+     "name": "Segna Wout Weghorst (Twente)",
+     "p": 0.4586,
+     "fair": 2.18,
+     "min_odds": 2.29,
+     "real": null
+    }
+   ],
+   "prob": 0.6807,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "b286f4d358",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "f6365802",
+     "lg": "I1",
+     "date": "2026-11-29",
+     "time": "17:00",
+     "home": "Roma",
+     "away": "Monza",
+     "markets": [
+      "SC_259481"
+     ],
+     "name": "Segna Donyell Malen (Roma)",
+     "p": 0.5675,
+     "fair": 1.76,
+     "min_odds": 1.85,
+     "real": null
+    },
+    {
+     "fx": "8d74f2c5",
+     "lg": "T1",
+     "date": "2026-11-30",
+     "time": "18:00",
+     "home": "Besiktas",
+     "away": "Galatasaray",
+     "markets": [
+      "SC_235677"
+     ],
+     "name": "Segna Dusan Vlahovic (Besiktas)",
+     "p": 0.4855,
+     "fair": 2.06,
+     "min_odds": 2.16,
+     "real": null
+    },
+    {
+     "fx": "af0f41aa",
+     "lg": "B1",
+     "date": "2026-11-29",
+     "time": "17:30",
+     "home": "Standard",
+     "away": "Club Brugge",
+     "markets": [
+      "SC_272489"
+     ],
+     "name": "Segna Dennis Dargahi (Standard)",
+     "p": 0.4682,
+     "fair": 2.14,
+     "min_odds": 2.24,
+     "real": null
+    },
+    {
+     "fx": "1f5143ae",
+     "lg": "N1",
+     "date": "2026-11-29",
+     "time": "19:00",
+     "home": "Nijmegen",
+     "away": "Twente",
+     "markets": [
+      "SC_177042"
+     ],
+     "name": "Segna Wout Weghorst (Twente)",
+     "p": 0.4586,
+     "fair": 2.18,
+     "min_odds": 2.29,
+     "real": null
+    },
+    {
+     "fx": "2d352c6a",
+     "lg": "D1",
+     "date": "2026-11-29",
+     "time": "16:30",
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "markets": [
+      "SC_146804"
+     ],
+     "name": "Segna Michael Gregoritsch (Augsburg)",
+     "p": 0.4447,
+     "fair": 2.25,
+     "min_odds": 2.36,
+     "real": null
+    },
+    {
+     "fx": "3474d1f4",
+     "lg": "SP1",
+     "date": "2026-11-29",
+     "time": "15:15",
+     "home": "La Coruna",
+     "away": "Barcelona",
+     "markets": [
+      "SC_231050"
+     ],
+     "name": "Segna Raphinha (Barcelona)",
+     "p": 0.4389,
+     "fair": 2.28,
+     "min_odds": 2.39,
+     "real": null
+    }
+   ],
+   "prob": 0.6132,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-11-29",
    "status": "IN CORSO"
   }
  ]
