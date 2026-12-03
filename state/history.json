@@ -16126,9 +16126,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-02",
    "status": "IN CORSO"
@@ -16619,6 +16619,78 @@
     "stagione"
    ],
    "created": "2026-12-02",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "ec1c7939ae",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "25075456",
+     "lg": "E0",
+     "date": "2026-12-03",
+     "time": "20:00",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7822,
+     "fair": 1.28,
+     "min_odds": 1.34,
+     "real": null
+    }
+   ],
+   "prob": 0.7822,
+   "fair": 1.28,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-03",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a2380bbf77",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "25075456",
+     "lg": "E0",
+     "date": "2026-12-03",
+     "time": "20:00",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "markets": [
+      "SC_301525"
+     ],
+     "name": "Segna Rodrigo Muniz (Fulham)",
+     "p": 0.2505,
+     "fair": 3.99,
+     "min_odds": 4.19,
+     "real": null
+    }
+   ],
+   "prob": 0.2505,
+   "fair": 3.99,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-03",
    "status": "IN CORSO"
   }
  ]
