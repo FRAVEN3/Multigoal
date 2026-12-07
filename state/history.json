@@ -17442,9 +17442,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-04",
    "status": "IN CORSO"
@@ -19418,9 +19418,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-06",
    "status": "IN CORSO"
@@ -19793,7 +19793,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "affidabili"
+    "affidabili",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-06",
    "status": "IN CORSO"
@@ -19863,9 +19865,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-06",
    "status": "IN CORSO"
@@ -20194,6 +20196,924 @@
     "stagione"
    ],
    "created": "2026-12-06",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "8cb113277a",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "2c93c45d",
+     "lg": "P1",
+     "date": "2026-12-07",
+     "time": "20:15",
+     "home": "Alverca",
+     "away": "Moreirense",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8351,
+     "fair": 1.2,
+     "min_odds": 1.26,
+     "real": null
+    },
+    {
+     "fx": "b6f5455d",
+     "lg": "G1",
+     "date": "2026-12-07",
+     "time": "17:00",
+     "home": "Panetolikos",
+     "away": "Atromitos",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8166,
+     "fair": 1.22,
+     "min_odds": 1.29,
+     "real": null
+    },
+    {
+     "fx": "fdd7ba2e",
+     "lg": "I1",
+     "date": "2026-12-07",
+     "time": "19:45",
+     "home": "Fiorentina",
+     "away": "Cagliari",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8063,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    },
+    {
+     "fx": "b43b7515",
+     "lg": "SP2",
+     "date": "2026-12-07",
+     "time": "15:15",
+     "home": "Burgos",
+     "away": "Cadiz",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8006,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.4402,
+   "fair": 2.27,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "69edd330c1",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "f8154401",
+     "lg": "T1",
+     "date": "2026-12-07",
+     "time": "17:00",
+     "home": "Kasimpasa",
+     "away": "Goztep",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7868,
+     "fair": 1.27,
+     "min_odds": 1.33,
+     "real": null
+    },
+    {
+     "fx": "63b67aba",
+     "lg": "SP1",
+     "date": "2026-12-07",
+     "time": "20:00",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7822,
+     "fair": 1.28,
+     "min_odds": 1.34,
+     "real": null
+    },
+    {
+     "fx": "8b524e05",
+     "lg": "SP2",
+     "date": "2026-12-07",
+     "time": "17:30",
+     "home": "Cordoba",
+     "away": "Las Palmas",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7754,
+     "fair": 1.29,
+     "min_odds": 1.35,
+     "real": null
+    }
+   ],
+   "prob": 0.4772,
+   "fair": 2.1,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d2388ad41a",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "fdd7ba2e",
+     "lg": "I1",
+     "date": "2026-12-07",
+     "time": "19:45",
+     "home": "Fiorentina",
+     "away": "Cagliari",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8063,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    }
+   ],
+   "prob": 0.8063,
+   "fair": 1.24,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "c697d349b2",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "b43b7515",
+     "lg": "SP2",
+     "date": "2026-12-07",
+     "time": "15:15",
+     "home": "Burgos",
+     "away": "Cadiz",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8006,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.8006,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "2c7afab4b9",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "f8154401",
+     "lg": "T1",
+     "date": "2026-12-07",
+     "time": "17:00",
+     "home": "Kasimpasa",
+     "away": "Goztep",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7868,
+     "fair": 1.27,
+     "min_odds": 1.33,
+     "real": null
+    }
+   ],
+   "prob": 0.7868,
+   "fair": 1.27,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a33430e99e",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "b43b7515",
+     "lg": "SP2",
+     "date": "2026-12-07",
+     "time": "15:15",
+     "home": "Burgos",
+     "away": "Cadiz",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6087,
+     "fair": 1.64,
+     "min_odds": 1.72,
+     "real": null
+    }
+   ],
+   "prob": 0.6087,
+   "fair": 1.64,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e367f267a2",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "fdd7ba2e",
+     "lg": "I1",
+     "date": "2026-12-07",
+     "time": "19:45",
+     "home": "Fiorentina",
+     "away": "Cagliari",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6007,
+     "fair": 1.66,
+     "min_odds": 1.75,
+     "real": null
+    }
+   ],
+   "prob": 0.6007,
+   "fair": 1.66,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "5a7664e877",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "63b67aba",
+     "lg": "SP1",
+     "date": "2026-12-07",
+     "time": "20:00",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.5983,
+     "fair": 1.67,
+     "min_odds": 1.75,
+     "real": null
+    }
+   ],
+   "prob": 0.5983,
+   "fair": 1.67,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a7b6c9fb71",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "8b524e05",
+     "lg": "SP2",
+     "date": "2026-12-07",
+     "time": "17:30",
+     "home": "Cordoba",
+     "away": "Las Palmas",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.5943,
+     "fair": 1.68,
+     "min_odds": 1.77,
+     "real": null
+    }
+   ],
+   "prob": 0.5943,
+   "fair": 1.68,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "77f68d8390",
+   "kind": "sistema",
+   "method": "RADUCIOIU",
+   "title": "Sistema Risultato Esatto 2 partite × 2 gruppi",
+   "descr": "4 colonne, come il foglio 'Contab Sistema RE'",
+   "picks": [
+    {
+     "fx": "b6f5455d",
+     "lg": "G1",
+     "date": "2026-12-07",
+     "time": "17:00",
+     "home": "Panetolikos",
+     "away": "Atromitos",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.4963,
+     "fair": 2.01,
+     "min_odds": 2.12,
+     "real": null
+    },
+    {
+     "fx": "b43b7515",
+     "lg": "SP2",
+     "date": "2026-12-07",
+     "time": "15:15",
+     "home": "Burgos",
+     "away": "Cadiz",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5083,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    }
+   ],
+   "prob": 0.2523,
+   "fair": 3.96,
+   "real": null,
+   "combos": 4,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "caaae297c2",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "63b67aba",
+     "lg": "SP1",
+     "date": "2026-12-07",
+     "time": "20:00",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7822,
+     "fair": 1.28,
+     "min_odds": 1.34,
+     "real": null
+    },
+    {
+     "fx": "8b524e05",
+     "lg": "SP2",
+     "date": "2026-12-07",
+     "time": "17:30",
+     "home": "Cordoba",
+     "away": "Las Palmas",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7754,
+     "fair": 1.29,
+     "min_odds": 1.35,
+     "real": null
+    },
+    {
+     "fx": "a44872b7",
+     "lg": "I1",
+     "date": "2026-12-07",
+     "time": "17:30",
+     "home": "Venezia",
+     "away": "Sassuolo",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7724,
+     "fair": 1.29,
+     "min_odds": 1.36,
+     "real": null
+    }
+   ],
+   "prob": 0.4685,
+   "fair": 2.13,
+   "real": null,
+   "combos": null,
+   "set": [
+    "affidabili"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "ec8057ae6f",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "63b67aba",
+     "lg": "SP1",
+     "date": "2026-12-07",
+     "time": "20:00",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7822,
+     "fair": 1.28,
+     "min_odds": 1.34,
+     "real": null
+    }
+   ],
+   "prob": 0.7822,
+   "fair": 1.28,
+   "real": null,
+   "combos": null,
+   "set": [
+    "affidabili"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "ae98d77d65",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "f8154401",
+     "lg": "T1",
+     "date": "2026-12-07",
+     "time": "17:00",
+     "home": "Kasimpasa",
+     "away": "Goztep",
+     "markets": [
+      "SC_288482"
+     ],
+     "name": "Segna Adrian Benedyczak (Kasimpasa)",
+     "p": 0.4305,
+     "fair": 2.32,
+     "min_odds": 2.44,
+     "real": null
+    }
+   ],
+   "prob": 0.4305,
+   "fair": 2.32,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "3266ef6014",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "a7015a0c",
+     "lg": "F2",
+     "date": "2026-12-07",
+     "time": "19:45",
+     "home": "Rodez",
+     "away": "Reims",
+     "markets": [
+      "SC_329454"
+     ],
+     "name": "Segna Yaya Fofana (Reims)",
+     "p": 0.4168,
+     "fair": 2.4,
+     "min_odds": 2.52,
+     "real": null
+    }
+   ],
+   "prob": 0.4168,
+   "fair": 2.4,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "09af8df019",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "2c93c45d",
+     "lg": "P1",
+     "date": "2026-12-07",
+     "time": "20:15",
+     "home": "Alverca",
+     "away": "Moreirense",
+     "markets": [
+      "SC_329667"
+     ],
+     "name": "Segna Dawda Camara (Alverca)",
+     "p": 0.3285,
+     "fair": 3.04,
+     "min_odds": 3.2,
+     "real": null
+    }
+   ],
+   "prob": 0.3285,
+   "fair": 3.04,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "c19d947a36",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "63b67aba",
+     "lg": "SP1",
+     "date": "2026-12-07",
+     "time": "20:00",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "markets": [
+      "SC_373542"
+     ],
+     "name": "Segna Adrián Niño (Malaga)",
+     "p": 0.4674,
+     "fair": 2.14,
+     "min_odds": 2.25,
+     "real": null
+    },
+    {
+     "fx": "f8154401",
+     "lg": "T1",
+     "date": "2026-12-07",
+     "time": "17:00",
+     "home": "Kasimpasa",
+     "away": "Goztep",
+     "markets": [
+      "SC_288482"
+     ],
+     "name": "Segna Adrian Benedyczak (Kasimpasa)",
+     "p": 0.4305,
+     "fair": 2.32,
+     "min_odds": 2.44,
+     "real": null
+    }
+   ],
+   "prob": 0.2012,
+   "fair": 4.97,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "b3c96c9e48",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "63b67aba",
+     "lg": "SP1",
+     "date": "2026-12-07",
+     "time": "20:00",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "markets": [
+      "SC_373542"
+     ],
+     "name": "Segna Adrián Niño (Malaga)",
+     "p": 0.4674,
+     "fair": 2.14,
+     "min_odds": 2.25,
+     "real": null
+    },
+    {
+     "fx": "f8154401",
+     "lg": "T1",
+     "date": "2026-12-07",
+     "time": "17:00",
+     "home": "Kasimpasa",
+     "away": "Goztep",
+     "markets": [
+      "SC_288482"
+     ],
+     "name": "Segna Adrian Benedyczak (Kasimpasa)",
+     "p": 0.4305,
+     "fair": 2.32,
+     "min_odds": 2.44,
+     "real": null
+    },
+    {
+     "fx": "a7015a0c",
+     "lg": "F2",
+     "date": "2026-12-07",
+     "time": "19:45",
+     "home": "Rodez",
+     "away": "Reims",
+     "markets": [
+      "SC_329454"
+     ],
+     "name": "Segna Yaya Fofana (Reims)",
+     "p": 0.4168,
+     "fair": 2.4,
+     "min_odds": 2.52,
+     "real": null
+    },
+    {
+     "fx": "9d69fd46",
+     "lg": "DNK",
+     "date": "2026-12-07",
+     "time": "18:00",
+     "home": "Viborg",
+     "away": "Sonderjyske",
+     "markets": [
+      "SC_333130"
+     ],
+     "name": "Segna Dorian Hanza (Viborg)",
+     "p": 0.3563,
+     "fair": 2.81,
+     "min_odds": 2.95,
+     "real": null
+    }
+   ],
+   "prob": 0.5557,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "25490122e0",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "63b67aba",
+     "lg": "SP1",
+     "date": "2026-12-07",
+     "time": "20:00",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "markets": [
+      "SC_373542"
+     ],
+     "name": "Segna Adrián Niño (Malaga)",
+     "p": 0.4674,
+     "fair": 2.14,
+     "min_odds": 2.25,
+     "real": null
+    },
+    {
+     "fx": "f8154401",
+     "lg": "T1",
+     "date": "2026-12-07",
+     "time": "17:00",
+     "home": "Kasimpasa",
+     "away": "Goztep",
+     "markets": [
+      "SC_288482"
+     ],
+     "name": "Segna Adrian Benedyczak (Kasimpasa)",
+     "p": 0.4305,
+     "fair": 2.32,
+     "min_odds": 2.44,
+     "real": null
+    },
+    {
+     "fx": "a7015a0c",
+     "lg": "F2",
+     "date": "2026-12-07",
+     "time": "19:45",
+     "home": "Rodez",
+     "away": "Reims",
+     "markets": [
+      "SC_329454"
+     ],
+     "name": "Segna Yaya Fofana (Reims)",
+     "p": 0.4168,
+     "fair": 2.4,
+     "min_odds": 2.52,
+     "real": null
+    },
+    {
+     "fx": "9d69fd46",
+     "lg": "DNK",
+     "date": "2026-12-07",
+     "time": "18:00",
+     "home": "Viborg",
+     "away": "Sonderjyske",
+     "markets": [
+      "SC_333130"
+     ],
+     "name": "Segna Dorian Hanza (Viborg)",
+     "p": 0.3563,
+     "fair": 2.81,
+     "min_odds": 2.95,
+     "real": null
+    },
+    {
+     "fx": "2c93c45d",
+     "lg": "P1",
+     "date": "2026-12-07",
+     "time": "20:15",
+     "home": "Alverca",
+     "away": "Moreirense",
+     "markets": [
+      "SC_329667"
+     ],
+     "name": "Segna Dawda Camara (Alverca)",
+     "p": 0.3285,
+     "fair": 3.04,
+     "min_odds": 3.2,
+     "real": null
+    },
+    {
+     "fx": "8b524e05",
+     "lg": "SP2",
+     "date": "2026-12-07",
+     "time": "17:30",
+     "home": "Cordoba",
+     "away": "Las Palmas",
+     "markets": [
+      "SC_331812"
+     ],
+     "name": "Segna Percan (Cordoba)",
+     "p": 0.3222,
+     "fair": 3.1,
+     "min_odds": 3.26,
+     "real": null
+    }
+   ],
+   "prob": 0.4285,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-07",
    "status": "IN CORSO"
   }
  ]
