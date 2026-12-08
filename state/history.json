@@ -16819,7 +16819,9 @@
      "p": 0.805,
      "fair": 1.24,
      "min_odds": 1.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2"
     },
     {
      "fx": "f30cec5a",
@@ -16835,7 +16837,9 @@
      "p": 0.7974,
      "fair": 1.25,
      "min_odds": 1.32,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-0"
     },
     {
      "fx": "f5fd966c",
@@ -16851,7 +16855,9 @@
      "p": 0.7962,
      "fair": 1.26,
      "min_odds": 1.32,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2"
     },
     {
      "fx": "c2c18cfe",
@@ -16867,7 +16873,9 @@
      "p": 0.7908,
      "fair": 1.26,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "1-6"
     }
    ],
    "prob": 0.4042,
@@ -16878,7 +16886,8 @@
     "tutti"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "7b06f27149",
@@ -16901,7 +16910,9 @@
      "p": 0.7908,
      "fair": 1.26,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-2"
     },
     {
      "fx": "c71ef861",
@@ -16917,7 +16928,9 @@
      "p": 0.7897,
      "fair": 1.27,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1"
     },
     {
      "fx": "fc87489c",
@@ -16933,7 +16946,9 @@
      "p": 0.7781,
      "fair": 1.29,
      "min_odds": 1.35,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2"
     }
    ],
    "prob": 0.4859,
@@ -16944,7 +16959,8 @@
     "tutti"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "96bc17cd67",
@@ -16967,7 +16983,9 @@
      "p": 0.805,
      "fair": 1.24,
      "min_odds": 1.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2"
     }
    ],
    "prob": 0.805,
@@ -16978,7 +16996,8 @@
     "tutti"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "0d6c804dbc",
@@ -17001,7 +17020,9 @@
      "p": 0.7974,
      "fair": 1.25,
      "min_odds": 1.32,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-0"
     }
    ],
    "prob": 0.7974,
@@ -17013,7 +17034,8 @@
     "affidabili"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "dc852351be",
@@ -17036,7 +17058,9 @@
      "p": 0.7962,
      "fair": 1.26,
      "min_odds": 1.32,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2"
     }
    ],
    "prob": 0.7962,
@@ -17047,7 +17071,8 @@
     "tutti"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "e9ad106198",
@@ -17070,7 +17095,9 @@
      "p": 0.7908,
      "fair": 1.26,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "1-6"
     }
    ],
    "prob": 0.7908,
@@ -17082,7 +17109,8 @@
     "affidabili"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "70840becd1",
@@ -17105,7 +17133,9 @@
      "p": 0.7908,
      "fair": 1.26,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-2"
     }
    ],
    "prob": 0.7908,
@@ -17117,7 +17147,8 @@
     "affidabili"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "b20d4a6dc2",
@@ -17140,7 +17171,9 @@
      "p": 0.7974,
      "fair": 1.25,
      "min_odds": 1.32,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-0"
     },
     {
      "fx": "c2c18cfe",
@@ -17156,7 +17189,9 @@
      "p": 0.7908,
      "fair": 1.26,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "1-6"
     },
     {
      "fx": "1bceb470",
@@ -17172,7 +17207,9 @@
      "p": 0.7908,
      "fair": 1.26,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-2"
     },
     {
      "fx": "bce84aad",
@@ -17188,7 +17225,9 @@
      "p": 0.7749,
      "fair": 1.29,
      "min_odds": 1.36,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "0-1"
     }
    ],
    "prob": 0.3864,
@@ -17199,7 +17238,8 @@
     "affidabili"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "8e6a884056",
@@ -17222,7 +17262,9 @@
      "p": 0.7749,
      "fair": 1.29,
      "min_odds": 1.36,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "0-1"
     }
    ],
    "prob": 0.7749,
@@ -17233,7 +17275,8 @@
     "affidabili"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "25b63ab0ce",
@@ -17256,7 +17299,9 @@
      "p": 0.7749,
      "fair": 1.29,
      "min_odds": 1.36,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "5-1"
     }
    ],
    "prob": 0.7749,
@@ -17267,7 +17312,8 @@
     "affidabili"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "f27ed0eb18",
@@ -17290,7 +17336,9 @@
      "p": 0.4155,
      "fair": 2.41,
      "min_odds": 2.53,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.4155,
@@ -17303,7 +17351,8 @@
     "stagione"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "e7aa03e4f0",
@@ -17434,7 +17483,9 @@
      "p": 0.3563,
      "fair": 2.81,
      "min_odds": 2.95,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.3563,
@@ -17447,7 +17498,8 @@
     "tutti"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "405e5f1a06",
@@ -17470,7 +17522,9 @@
      "p": 0.4155,
      "fair": 2.41,
      "min_odds": 2.53,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "0d808abf",
@@ -17499,7 +17553,8 @@
     "stagione"
    ],
    "created": "2026-12-04",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "a1a5b8f706",
@@ -17522,7 +17577,9 @@
      "p": 0.4155,
      "fair": 2.41,
      "min_odds": 2.53,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "0d808abf",
@@ -17607,7 +17664,9 @@
      "p": 0.4155,
      "fair": 2.41,
      "min_odds": 2.53,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "0d808abf",
@@ -17671,7 +17730,9 @@
      "p": 0.3563,
      "fair": 2.81,
      "min_odds": 2.95,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "1bceb470",
@@ -17687,7 +17748,9 @@
      "p": 0.356,
      "fair": 2.81,
      "min_odds": 2.95,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.4093,
@@ -17724,7 +17787,9 @@
      "p": 0.8375,
      "fair": 1.19,
      "min_odds": 1.25,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "0-2 (0-2)"
     },
     {
      "fx": "0bd08fb6",
@@ -17740,7 +17805,9 @@
      "p": 0.8375,
      "fair": 1.19,
      "min_odds": 1.25,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (0-0)"
     },
     {
      "fx": "2c93c45d",
@@ -17756,7 +17823,9 @@
      "p": 0.8351,
      "fair": 1.2,
      "min_odds": 1.26,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-2 (2-0)"
     },
     {
      "fx": "eb14b842",
@@ -17772,7 +17841,9 @@
      "p": 0.823,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-1 (0-1)"
     }
    ],
    "prob": 0.4821,
@@ -17785,7 +17856,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "8e826e102a",
@@ -17808,7 +17880,9 @@
      "p": 0.8208,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (0-0)"
     },
     {
      "fx": "057c0479",
@@ -17824,7 +17898,9 @@
      "p": 0.8208,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (1-1)"
     },
     {
      "fx": "7d2dfbce",
@@ -17840,7 +17916,9 @@
      "p": 0.8182,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (0-0)"
     },
     {
      "fx": "43cccfd5",
@@ -17856,7 +17934,9 @@
      "p": 0.8182,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (1-0)"
     }
    ],
    "prob": 0.451,
@@ -17868,7 +17948,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "9fa8c6c029",
@@ -17891,7 +17972,9 @@
      "p": 0.8375,
      "fair": 1.19,
      "min_odds": 1.25,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "0-2 (0-2)"
     }
    ],
    "prob": 0.8375,
@@ -17904,7 +17987,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "a7f6330020",
@@ -17927,7 +18011,9 @@
      "p": 0.8375,
      "fair": 1.19,
      "min_odds": 1.25,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (0-0)"
     }
    ],
    "prob": 0.8375,
@@ -17940,7 +18026,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "ccc7e5d8e0",
@@ -17963,7 +18050,9 @@
      "p": 0.8351,
      "fair": 1.2,
      "min_odds": 1.26,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-2 (2-0)"
     }
    ],
    "prob": 0.8351,
@@ -17976,7 +18065,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "4a99ecc665",
@@ -17999,7 +18089,9 @@
      "p": 0.823,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-1 (0-1)"
     }
    ],
    "prob": 0.823,
@@ -18012,7 +18104,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "557e9d3fcb",
@@ -18035,7 +18128,9 @@
      "p": 0.8208,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (0-0)"
     }
    ],
    "prob": 0.8208,
@@ -18047,7 +18142,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "2a078ea504",
@@ -18070,7 +18166,9 @@
      "p": 0.5075,
      "fair": 1.97,
      "min_odds": 2.07,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-0 (2-0)"
     }
    ],
    "prob": 0.5075,
@@ -18083,7 +18181,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "a09a563d78",
@@ -18106,7 +18205,9 @@
      "p": 0.5075,
      "fair": 1.97,
      "min_odds": 2.07,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "0-3 (0-3)"
     }
    ],
    "prob": 0.5075,
@@ -18119,7 +18220,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "105b970076",
@@ -18142,7 +18244,9 @@
      "p": 0.4667,
      "fair": 2.14,
      "min_odds": 2.25,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "0-1 (0-1)"
     }
    ],
    "prob": 0.4667,
@@ -18155,7 +18259,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "cdee937290",
@@ -18178,7 +18283,9 @@
      "p": 0.4642,
      "fair": 2.15,
      "min_odds": 2.26,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "1-0 (1-0)"
     }
    ],
    "prob": 0.4642,
@@ -18191,7 +18298,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "755804b2c3",
@@ -18214,7 +18322,9 @@
      "p": 0.4642,
      "fair": 2.15,
      "min_odds": 2.26,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (0-1)"
     }
    ],
    "prob": 0.4642,
@@ -18227,7 +18337,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "1ebe8119e5",
@@ -18250,7 +18361,9 @@
      "p": 0.5075,
      "fair": 1.97,
      "min_odds": 2.07,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-0 (2-0)"
     },
     {
      "fx": "3f37ee9a",
@@ -18266,7 +18379,9 @@
      "p": 0.5075,
      "fair": 1.97,
      "min_odds": 2.07,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "0-3 (0-3)"
     }
    ],
    "prob": 0.2576,
@@ -18279,7 +18394,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "196c06d572",
@@ -18302,7 +18418,9 @@
      "p": 0.5075,
      "fair": 1.97,
      "min_odds": 2.07,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-0 (2-0)"
     },
     {
      "fx": "3f37ee9a",
@@ -18318,7 +18436,9 @@
      "p": 0.5075,
      "fair": 1.97,
      "min_odds": 2.07,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "0-3 (0-3)"
     },
     {
      "fx": "fc826050",
@@ -18334,7 +18454,9 @@
      "p": 0.4667,
      "fair": 2.14,
      "min_odds": 2.25,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "0-1 (0-1)"
     }
    ],
    "prob": 0.1202,
@@ -18347,7 +18469,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "7a1610f771",
@@ -18370,7 +18493,9 @@
      "p": 0.556,
      "fair": 1.8,
      "min_odds": 1.89,
-     "real": 1.89
+     "real": 1.89,
+     "esito": "W",
+     "score": "1-1 (1-0)"
     },
     {
      "fx": "5a742ff8",
@@ -18386,7 +18511,9 @@
      "p": 0.556,
      "fair": 1.8,
      "min_odds": 1.89,
-     "real": 1.85
+     "real": 1.85,
+     "esito": "L",
+     "score": "2-2 (1-1)"
     }
    ],
    "prob": 0.3091,
@@ -18399,7 +18526,10 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08",
+   "stake": 10,
+   "profit": -10
   },
   {
    "id": "e1e6dc0a12",
@@ -18422,7 +18552,9 @@
      "p": 0.6364,
      "fair": 1.57,
      "min_odds": 1.65,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "3-2 (2-1)"
     }
    ],
    "prob": 0.6364,
@@ -18435,7 +18567,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "528a072332",
@@ -18458,7 +18591,9 @@
      "p": 0.6364,
      "fair": 1.57,
      "min_odds": 1.65,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-0 (0-0)"
     }
    ],
    "prob": 0.6364,
@@ -18471,7 +18606,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "d69d3ac4bb",
@@ -18494,7 +18630,9 @@
      "p": 0.6364,
      "fair": 1.57,
      "min_odds": 1.65,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "2-2 (2-1)"
     }
    ],
    "prob": 0.6364,
@@ -18507,7 +18645,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "5e264268a2",
@@ -18530,7 +18669,9 @@
      "p": 0.6364,
      "fair": 1.57,
      "min_odds": 1.65,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "0-3 (0-0)"
     }
    ],
    "prob": 0.6364,
@@ -18543,7 +18684,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "fc453de2b3",
@@ -18566,7 +18708,9 @@
      "p": 0.6364,
      "fair": 1.57,
      "min_odds": 1.65,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "3-1 (1-0)"
     }
    ],
    "prob": 0.6364,
@@ -18579,7 +18723,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "3a18987615",
@@ -18603,7 +18748,9 @@
      "p": 0.5324,
      "fair": 1.88,
      "min_odds": 1.97,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "3-2 (2-1)"
     },
     {
      "fx": "54f0c00c",
@@ -18620,7 +18767,9 @@
      "p": 0.5096,
      "fair": 1.96,
      "min_odds": 2.06,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-0 (0-0)"
     }
    ],
    "prob": 0.2713,
@@ -18633,7 +18782,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "e0649385b4",
@@ -18656,7 +18806,9 @@
      "p": 0.8208,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (1-1)"
     },
     {
      "fx": "7d2dfbce",
@@ -18672,7 +18824,9 @@
      "p": 0.8182,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (0-0)"
     },
     {
      "fx": "43cccfd5",
@@ -18688,7 +18842,9 @@
      "p": 0.8182,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (1-0)"
     },
     {
      "fx": "b6f5455d",
@@ -18704,7 +18860,9 @@
      "p": 0.8166,
      "fair": 1.22,
      "min_odds": 1.29,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (2-1)"
     }
    ],
    "prob": 0.4487,
@@ -18715,7 +18873,8 @@
     "affidabili"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "37d7ea646d",
@@ -18738,7 +18897,9 @@
      "p": 0.8208,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (1-1)"
     }
    ],
    "prob": 0.8208,
@@ -18751,7 +18912,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "35fb14df4b",
@@ -18774,7 +18936,9 @@
      "p": 0.5328,
      "fair": 1.88,
      "min_odds": 1.97,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.5328,
@@ -18787,7 +18951,8 @@
     "tutti"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "0c8036c648",
@@ -18810,7 +18975,9 @@
      "p": 0.5256,
      "fair": 1.9,
      "min_odds": 2.0,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.5256,
@@ -18823,7 +18990,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "cdb5947ca6",
@@ -18846,7 +19014,9 @@
      "p": 0.5212,
      "fair": 1.92,
      "min_odds": 2.01,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.5212,
@@ -18859,7 +19029,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "06aaf3dd86",
@@ -18882,7 +19053,9 @@
      "p": 0.5152,
      "fair": 1.94,
      "min_odds": 2.04,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.5152,
@@ -18895,7 +19068,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "cbc9350587",
@@ -18918,7 +19092,9 @@
      "p": 0.497,
      "fair": 2.01,
      "min_odds": 2.11,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.497,
@@ -18931,7 +19107,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "84198a7d20",
@@ -18954,7 +19131,9 @@
      "p": 0.5328,
      "fair": 1.88,
      "min_odds": 1.97,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "0900e70f",
@@ -18970,7 +19149,9 @@
      "p": 0.5256,
      "fair": 1.9,
      "min_odds": 2.0,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.28,
@@ -18983,7 +19164,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "ba03b8f3e2",
@@ -19006,7 +19188,9 @@
      "p": 0.5328,
      "fair": 1.88,
      "min_odds": 1.97,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "0900e70f",
@@ -19022,7 +19206,9 @@
      "p": 0.5256,
      "fair": 1.9,
      "min_odds": 2.0,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "a253c45f",
@@ -19038,7 +19224,9 @@
      "p": 0.5212,
      "fair": 1.92,
      "min_odds": 2.01,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "d417896b",
@@ -19054,7 +19242,9 @@
      "p": 0.5152,
      "fair": 1.94,
      "min_odds": 2.04,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.7222,
@@ -19068,7 +19258,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "b77105186f",
@@ -19091,7 +19282,9 @@
      "p": 0.5328,
      "fair": 1.88,
      "min_odds": 1.97,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "0900e70f",
@@ -19107,7 +19300,9 @@
      "p": 0.5256,
      "fair": 1.9,
      "min_odds": 2.0,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "a253c45f",
@@ -19123,7 +19318,9 @@
      "p": 0.5212,
      "fair": 1.92,
      "min_odds": 2.01,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "d417896b",
@@ -19139,7 +19336,9 @@
      "p": 0.5152,
      "fair": 1.94,
      "min_odds": 2.04,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "546e63f2",
@@ -19155,7 +19354,9 @@
      "p": 0.497,
      "fair": 2.01,
      "min_odds": 2.11,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "b1186877",
@@ -19171,7 +19372,9 @@
      "p": 0.4935,
      "fair": 2.03,
      "min_odds": 2.13,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.6826,
@@ -19185,7 +19388,8 @@
     "stagione"
    ],
    "created": "2026-12-05",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "f06946cf0e",
@@ -19208,7 +19412,9 @@
      "p": 0.8351,
      "fair": 1.2,
      "min_odds": 1.26,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-2 (2-0)"
     },
     {
      "fx": "d16b2c2a",
@@ -19224,7 +19430,9 @@
      "p": 0.8208,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (0-0)"
     },
     {
      "fx": "057c0479",
@@ -19240,7 +19448,9 @@
      "p": 0.8208,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (1-1)"
     },
     {
      "fx": "43cccfd5",
@@ -19256,7 +19466,9 @@
      "p": 0.8182,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (1-0)"
     }
    ],
    "prob": 0.4603,
@@ -19268,7 +19480,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "f7caa916d2",
@@ -19291,7 +19504,9 @@
      "p": 0.8166,
      "fair": 1.22,
      "min_odds": 1.29,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (2-1)"
     },
     {
      "fx": "bcd016b1",
@@ -19307,7 +19522,9 @@
      "p": 0.8139,
      "fair": 1.23,
      "min_odds": 1.29,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "0-0 (0-0)"
     },
     {
      "fx": "859b55fd",
@@ -19323,7 +19540,9 @@
      "p": 0.8063,
      "fair": 1.24,
      "min_odds": 1.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-1 (1-0)"
     },
     {
      "fx": "fdd7ba2e",
@@ -19339,7 +19558,9 @@
      "p": 0.8063,
      "fair": 1.24,
      "min_odds": 1.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (2-1)"
     }
    ],
    "prob": 0.4321,
@@ -19351,7 +19572,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "1b4ba4c9ae",
@@ -19374,7 +19596,9 @@
      "p": 0.8182,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (1-0)"
     }
    ],
    "prob": 0.8182,
@@ -19387,7 +19611,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "f4f2dad48c",
@@ -19410,7 +19635,9 @@
      "p": 0.8166,
      "fair": 1.22,
      "min_odds": 1.29,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (2-1)"
     }
    ],
    "prob": 0.8166,
@@ -19423,7 +19650,8 @@
     "tutti"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "05f6751eec",
@@ -19446,7 +19674,9 @@
      "p": 0.5075,
      "fair": 1.97,
      "min_odds": 2.07,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-0 (2-0)"
     },
     {
      "fx": "5647d446",
@@ -19462,7 +19692,9 @@
      "p": 0.4642,
      "fair": 2.15,
      "min_odds": 2.26,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (0-1)"
     }
    ],
    "prob": 0.2356,
@@ -19475,7 +19707,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "0b7a945bc4",
@@ -19498,7 +19731,9 @@
      "p": 0.6339,
      "fair": 1.58,
      "min_odds": 1.66,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "0-0 (0-0)"
     }
    ],
    "prob": 0.6339,
@@ -19510,7 +19745,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "c87715687c",
@@ -19534,7 +19770,9 @@
      "p": 0.5096,
      "fair": 1.96,
      "min_odds": 2.06,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-0 (0-0)"
     },
     {
      "fx": "7e2ed83b",
@@ -19551,7 +19789,9 @@
      "p": 0.494,
      "fair": 2.02,
      "min_odds": 2.13,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (2-1)"
     }
    ],
    "prob": 0.2517,
@@ -19564,7 +19804,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "a7aafe5917",
@@ -19587,7 +19828,9 @@
      "p": 0.8351,
      "fair": 1.2,
      "min_odds": 1.26,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-2 (2-0)"
     },
     {
      "fx": "057c0479",
@@ -19603,7 +19846,9 @@
      "p": 0.8208,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-2 (1-1)"
     },
     {
      "fx": "43cccfd5",
@@ -19619,7 +19864,9 @@
      "p": 0.8182,
      "fair": 1.22,
      "min_odds": 1.28,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (1-0)"
     },
     {
      "fx": "b6f5455d",
@@ -19635,7 +19882,9 @@
      "p": 0.8166,
      "fair": 1.22,
      "min_odds": 1.29,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (2-1)"
     }
    ],
    "prob": 0.458,
@@ -19646,7 +19895,8 @@
     "affidabili"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "fcb4a1f466",
@@ -19669,7 +19919,9 @@
      "p": 0.8139,
      "fair": 1.23,
      "min_odds": 1.29,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "0-0 (0-0)"
     },
     {
      "fx": "859b55fd",
@@ -19685,7 +19937,9 @@
      "p": 0.8063,
      "fair": 1.24,
      "min_odds": 1.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-1 (1-0)"
     },
     {
      "fx": "fdd7ba2e",
@@ -19701,7 +19955,9 @@
      "p": 0.8063,
      "fair": 1.24,
      "min_odds": 1.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (2-1)"
     },
     {
      "fx": "e21181fe",
@@ -19717,7 +19973,9 @@
      "p": 0.8024,
      "fair": 1.25,
      "min_odds": 1.31,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-1 (0-0)"
     }
    ],
    "prob": 0.4246,
@@ -19728,7 +19986,8 @@
     "affidabili"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "8559f3ac64",
@@ -19751,7 +20010,9 @@
      "p": 0.8139,
      "fair": 1.23,
      "min_odds": 1.29,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "0-0 (0-0)"
     }
    ],
    "prob": 0.8139,
@@ -19762,7 +20023,8 @@
     "affidabili"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "c221ca2dc3",
@@ -19785,7 +20047,9 @@
      "p": 0.6192,
      "fair": 1.61,
      "min_odds": 1.7,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "2-1 (2-1)"
     }
    ],
    "prob": 0.6192,
@@ -19798,7 +20062,8 @@
     "tutti"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "5c63eaefbc",
@@ -19821,7 +20086,9 @@
      "p": 0.4935,
      "fair": 2.03,
      "min_odds": 2.13,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.4935,
@@ -19834,7 +20101,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "745edff5d0",
@@ -19857,7 +20125,9 @@
      "p": 0.4674,
      "fair": 2.14,
      "min_odds": 2.25,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.4674,
@@ -19870,7 +20140,8 @@
     "tutti"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "711da5668e",
@@ -19893,7 +20164,9 @@
      "p": 0.4557,
      "fair": 2.19,
      "min_odds": 2.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.4557,
@@ -19906,7 +20179,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "528af572a0",
@@ -19929,7 +20203,9 @@
      "p": 0.4532,
      "fair": 2.21,
      "min_odds": 2.32,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.4532,
@@ -19942,7 +20218,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "7e3b2c82b1",
@@ -19965,7 +20242,9 @@
      "p": 0.5328,
      "fair": 1.88,
      "min_odds": 1.97,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "b1186877",
@@ -19981,7 +20260,9 @@
      "p": 0.4935,
      "fair": 2.03,
      "min_odds": 2.13,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.2629,
@@ -19994,7 +20275,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "7e8e2be4ec",
@@ -20017,7 +20299,9 @@
      "p": 0.5328,
      "fair": 1.88,
      "min_odds": 1.97,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "b1186877",
@@ -20033,7 +20317,9 @@
      "p": 0.4935,
      "fair": 2.03,
      "min_odds": 2.13,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "63b67aba",
@@ -20049,7 +20335,9 @@
      "p": 0.4674,
      "fair": 2.14,
      "min_odds": 2.25,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "1aece168",
@@ -20065,7 +20353,9 @@
      "p": 0.4557,
      "fair": 2.19,
      "min_odds": 2.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.6687,
@@ -20079,7 +20369,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "fd7dda339a",
@@ -20102,7 +20393,9 @@
      "p": 0.5328,
      "fair": 1.88,
      "min_odds": 1.97,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "b1186877",
@@ -20118,7 +20411,9 @@
      "p": 0.4935,
      "fair": 2.03,
      "min_odds": 2.13,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "63b67aba",
@@ -20134,7 +20429,9 @@
      "p": 0.4674,
      "fair": 2.14,
      "min_odds": 2.25,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "1aece168",
@@ -20150,7 +20447,9 @@
      "p": 0.4557,
      "fair": 2.19,
      "min_odds": 2.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "d0cab012",
@@ -20166,7 +20465,9 @@
      "p": 0.4532,
      "fair": 2.21,
      "min_odds": 2.32,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "10ef782c",
@@ -20182,7 +20483,9 @@
      "p": 0.441,
      "fair": 2.27,
      "min_odds": 2.38,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.6065,
@@ -20196,7 +20499,8 @@
     "stagione"
    ],
    "created": "2026-12-06",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "8cb113277a",
@@ -20219,7 +20523,9 @@
      "p": 0.8351,
      "fair": 1.2,
      "min_odds": 1.26,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-2 (2-0)"
     },
     {
      "fx": "b6f5455d",
@@ -20235,7 +20541,9 @@
      "p": 0.8166,
      "fair": 1.22,
      "min_odds": 1.29,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (2-1)"
     },
     {
      "fx": "fdd7ba2e",
@@ -20251,7 +20559,9 @@
      "p": 0.8063,
      "fair": 1.24,
      "min_odds": 1.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (2-1)"
     },
     {
      "fx": "b43b7515",
@@ -20267,7 +20577,9 @@
      "p": 0.8006,
      "fair": 1.25,
      "min_odds": 1.31,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-3 (1-2)"
     }
    ],
    "prob": 0.4402,
@@ -20280,7 +20592,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "69edd330c1",
@@ -20303,7 +20616,9 @@
      "p": 0.7868,
      "fair": 1.27,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-1 (0-0)"
     },
     {
      "fx": "63b67aba",
@@ -20319,7 +20634,9 @@
      "p": 0.7822,
      "fair": 1.28,
      "min_odds": 1.34,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "6-1 (2-1)"
     },
     {
      "fx": "8b524e05",
@@ -20335,7 +20652,9 @@
      "p": 0.7754,
      "fair": 1.29,
      "min_odds": 1.35,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-1 (0-0)"
     }
    ],
    "prob": 0.4772,
@@ -20347,7 +20666,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "d2388ad41a",
@@ -20370,7 +20690,9 @@
      "p": 0.8063,
      "fair": 1.24,
      "min_odds": 1.3,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "3-1 (2-1)"
     }
    ],
    "prob": 0.8063,
@@ -20383,7 +20705,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "c697d349b2",
@@ -20406,7 +20729,9 @@
      "p": 0.8006,
      "fair": 1.25,
      "min_odds": 1.31,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-3 (1-2)"
     }
    ],
    "prob": 0.8006,
@@ -20419,7 +20744,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "2c7afab4b9",
@@ -20442,7 +20768,9 @@
      "p": 0.7868,
      "fair": 1.27,
      "min_odds": 1.33,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "1-1 (0-0)"
     }
    ],
    "prob": 0.7868,
@@ -20454,7 +20782,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "a33430e99e",
@@ -20477,7 +20806,9 @@
      "p": 0.6087,
      "fair": 1.64,
      "min_odds": 1.72,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-3 (1-2)"
     }
    ],
    "prob": 0.6087,
@@ -20490,7 +20821,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "e367f267a2",
@@ -20513,7 +20845,9 @@
      "p": 0.6007,
      "fair": 1.66,
      "min_odds": 1.75,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "3-1 (2-1)"
     }
    ],
    "prob": 0.6007,
@@ -20526,7 +20860,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "5a7664e877",
@@ -20549,7 +20884,9 @@
      "p": 0.5983,
      "fair": 1.67,
      "min_odds": 1.75,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "6-1 (2-1)"
     }
    ],
    "prob": 0.5983,
@@ -20562,7 +20899,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "a7b6c9fb71",
@@ -20585,7 +20923,9 @@
      "p": 0.5943,
      "fair": 1.68,
      "min_odds": 1.77,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-1 (0-0)"
     }
    ],
    "prob": 0.5943,
@@ -20598,7 +20938,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "77f68d8390",
@@ -20622,7 +20963,9 @@
      "p": 0.4963,
      "fair": 2.01,
      "min_odds": 2.12,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (2-1)"
     },
     {
      "fx": "b43b7515",
@@ -20639,7 +20982,9 @@
      "p": 0.5083,
      "fair": 1.97,
      "min_odds": 2.07,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-3 (1-2)"
     }
    ],
    "prob": 0.2523,
@@ -20652,7 +20997,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "caaae297c2",
@@ -20675,7 +21021,9 @@
      "p": 0.7822,
      "fair": 1.28,
      "min_odds": 1.34,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "6-1 (2-1)"
     },
     {
      "fx": "8b524e05",
@@ -20691,7 +21039,9 @@
      "p": 0.7754,
      "fair": 1.29,
      "min_odds": 1.35,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "4-1 (0-0)"
     },
     {
      "fx": "a44872b7",
@@ -20707,7 +21057,9 @@
      "p": 0.7724,
      "fair": 1.29,
      "min_odds": 1.36,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "2-1 (0-1)"
     }
    ],
    "prob": 0.4685,
@@ -20718,7 +21070,8 @@
     "affidabili"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "ec8057ae6f",
@@ -20741,7 +21094,9 @@
      "p": 0.7822,
      "fair": 1.28,
      "min_odds": 1.34,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "6-1 (2-1)"
     }
    ],
    "prob": 0.7822,
@@ -20752,7 +21107,8 @@
     "affidabili"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "ae98d77d65",
@@ -20775,7 +21131,9 @@
      "p": 0.4305,
      "fair": 2.32,
      "min_odds": 2.44,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.4305,
@@ -20788,7 +21146,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "3266ef6014",
@@ -20811,7 +21170,9 @@
      "p": 0.4168,
      "fair": 2.4,
      "min_odds": 2.52,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.4168,
@@ -20824,7 +21185,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "09af8df019",
@@ -20847,7 +21209,9 @@
      "p": 0.3285,
      "fair": 3.04,
      "min_odds": 3.2,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.3285,
@@ -20860,7 +21224,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-08"
   },
   {
    "id": "c19d947a36",
@@ -20883,7 +21248,9 @@
      "p": 0.4674,
      "fair": 2.14,
      "min_odds": 2.25,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "f8154401",
@@ -20899,7 +21266,9 @@
      "p": 0.4305,
      "fair": 2.32,
      "min_odds": 2.44,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.2012,
@@ -20912,7 +21281,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "b3c96c9e48",
@@ -20935,7 +21305,9 @@
      "p": 0.4674,
      "fair": 2.14,
      "min_odds": 2.25,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "f8154401",
@@ -20951,7 +21323,9 @@
      "p": 0.4305,
      "fair": 2.32,
      "min_odds": 2.44,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "a7015a0c",
@@ -20967,7 +21341,9 @@
      "p": 0.4168,
      "fair": 2.4,
      "min_odds": 2.52,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "9d69fd46",
@@ -20983,7 +21359,9 @@
      "p": 0.3563,
      "fair": 2.81,
      "min_odds": 2.95,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     }
    ],
    "prob": 0.5557,
@@ -20997,7 +21375,8 @@
     "stagione"
    ],
    "created": "2026-12-07",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-08"
   },
   {
    "id": "25490122e0",
@@ -21020,7 +21399,9 @@
      "p": 0.4674,
      "fair": 2.14,
      "min_odds": 2.25,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "f8154401",
@@ -21036,7 +21417,9 @@
      "p": 0.4305,
      "fair": 2.32,
      "min_odds": 2.44,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "a7015a0c",
@@ -21052,7 +21435,9 @@
      "p": 0.4168,
      "fair": 2.4,
      "min_odds": 2.52,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "9d69fd46",
@@ -21068,7 +21453,9 @@
      "p": 0.3563,
      "fair": 2.81,
      "min_odds": 2.95,
-     "real": null
+     "real": null,
+     "esito": "L",
+     "score": "non ha segnato"
     },
     {
      "fx": "2c93c45d",
@@ -21084,7 +21471,9 @@
      "p": 0.3285,
      "fair": 3.04,
      "min_odds": 3.2,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     },
     {
      "fx": "8b524e05",
@@ -21100,7 +21489,9 @@
      "p": 0.3222,
      "fair": 3.1,
      "min_odds": 3.26,
-     "real": null
+     "real": null,
+     "esito": "W",
+     "score": "ha segnato"
     }
    ],
    "prob": 0.4285,
@@ -21114,6 +21505,1075 @@
     "stagione"
    ],
    "created": "2026-12-07",
+   "status": "PERSA",
+   "settled": "2026-12-08"
+  },
+  {
+   "id": "01f89537ab",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "ddd7091b",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "11:30",
+     "home": "Benevento",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8385,
+     "fair": 1.19,
+     "min_odds": 1.25,
+     "real": null
+    },
+    {
+     "fx": "a0a33bf4",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "14:00",
+     "home": "Carrarese",
+     "away": "Pisa",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8249,
+     "fair": 1.21,
+     "min_odds": 1.27,
+     "real": null
+    },
+    {
+     "fx": "87d2b4a0",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Modena",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8249,
+     "fair": 1.21,
+     "min_odds": 1.27,
+     "real": null
+    },
+    {
+     "fx": "aa0e3b44",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "19:45",
+     "home": "West Brom",
+     "away": "Cardiff",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.804,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.4587,
+   "fair": 2.18,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a261336158",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "9d4c9dfd",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "19:45",
+     "home": "Wrexham",
+     "away": "Charlton",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.804,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "700d8d9d",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "19:45",
+     "home": "Preston",
+     "away": "Portsmouth",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.804,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "e83cec21",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "14:00",
+     "home": "Vicenza",
+     "away": "Mantova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "86bb0b36",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "16:15",
+     "home": "Ascoli",
+     "away": "Juve Stabia",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.4176,
+   "fair": 2.39,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "06069c7157",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "ddd7091b",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "11:30",
+     "home": "Benevento",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8385,
+     "fair": 1.19,
+     "min_odds": 1.25,
+     "real": null
+    }
+   ],
+   "prob": 0.8385,
+   "fair": 1.19,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "dd1766fc74",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "a0a33bf4",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "14:00",
+     "home": "Carrarese",
+     "away": "Pisa",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8249,
+     "fair": 1.21,
+     "min_odds": 1.27,
+     "real": null
+    }
+   ],
+   "prob": 0.8249,
+   "fair": 1.21,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "ace9b47c37",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "87d2b4a0",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Modena",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8249,
+     "fair": 1.21,
+     "min_odds": 1.27,
+     "real": null
+    }
+   ],
+   "prob": 0.8249,
+   "fair": 1.21,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "b139d0fe80",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "aa0e3b44",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "19:45",
+     "home": "West Brom",
+     "away": "Cardiff",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.804,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.804,
+   "fair": 1.24,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "95bc7deac7",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "9d4c9dfd",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "19:45",
+     "home": "Wrexham",
+     "away": "Charlton",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.804,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.804,
+   "fair": 1.24,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "fccdeedcad",
+   "kind": "multipla",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu multipla Under 2.5",
+   "descr": "Partite con media Batistuta bassa, quota ~2",
+   "picks": [
+    {
+     "fx": "35c36ab4",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Granada",
+     "away": "Tenerife",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5326,
+     "fair": 1.88,
+     "min_odds": 1.97,
+     "real": 1.62
+    },
+    {
+     "fx": "c1b386f1",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Empoli",
+     "away": "Sudtirol",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5221,
+     "fair": 1.92,
+     "min_odds": 2.01,
+     "real": 1.72
+    }
+   ],
+   "prob": 0.2781,
+   "fair": 3.6,
+   "real": 2.79,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "11d7e2fc2a",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "93fbe0ed",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Castellon",
+     "away": "Eibar",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6146,
+     "fair": 1.63,
+     "min_odds": 1.71,
+     "real": null
+    }
+   ],
+   "prob": 0.6146,
+   "fair": 1.63,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "0a01ab0574",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6134,
+     "fair": 1.63,
+     "min_odds": 1.71,
+     "real": null
+    }
+   ],
+   "prob": 0.6134,
+   "fair": 1.63,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a5e5fc59ad",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "efe31f69",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Andorra",
+     "away": "Mallorca",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6126,
+     "fair": 1.63,
+     "min_odds": 1.71,
+     "real": null
+    }
+   ],
+   "prob": 0.6126,
+   "fair": 1.63,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e5f9f6934f",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "0d1cebc5",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "19:45",
+     "home": "Millwall",
+     "away": "Sheffield United",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6124,
+     "fair": 1.63,
+     "min_odds": 1.71,
+     "real": null
+    }
+   ],
+   "prob": 0.6124,
+   "fair": 1.63,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e1c953ad24",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "87f0b86d",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "19:45",
+     "home": "Derby",
+     "away": "Bristol City",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6124,
+     "fair": 1.63,
+     "min_odds": 1.71,
+     "real": null
+    }
+   ],
+   "prob": 0.6124,
+   "fair": 1.63,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "c3f21e7ec0",
+   "kind": "sistema",
+   "method": "RADUCIOIU",
+   "title": "Sistema Risultato Esatto 2 partite × 2 gruppi",
+   "descr": "4 colonne, come il foglio 'Contab Sistema RE'",
+   "picks": [
+    {
+     "fx": "93fbe0ed",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Castellon",
+     "away": "Eibar",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5035,
+     "fair": 1.99,
+     "min_odds": 2.09,
+     "real": null
+    },
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "RE_X",
+      "RE_C"
+     ],
+     "name": "Ris. esatto 0-0 / 1-1 / 2-2 oppure Ris. esatto 1-0 / 2-0 / 2-1",
+     "p": 0.5102,
+     "fair": 1.96,
+     "min_odds": 2.06,
+     "real": null
+    }
+   ],
+   "prob": 0.2569,
+   "fair": 3.89,
+   "real": null,
+   "combos": 4,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "cbd787ad73",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4433,
+     "fair": 2.26,
+     "min_odds": 2.37,
+     "real": null
+    }
+   ],
+   "prob": 0.4433,
+   "fair": 2.26,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "4f08a194d8",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "242d98a0",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "home": "Verona",
+     "away": "Avellino",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.4415,
+     "fair": 2.27,
+     "min_odds": 2.38,
+     "real": null
+    }
+   ],
+   "prob": 0.4415,
+   "fair": 2.27,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "9cab516f6f",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "9a662f24",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "20:00",
+     "home": "West Ham",
+     "away": "Middlesbrough",
+     "markets": [
+      "SC_349181"
+     ],
+     "name": "Segna Will Lankshear (Middlesbrough)",
+     "p": 0.4292,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    }
+   ],
+   "prob": 0.4292,
+   "fair": 2.33,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "9311209915",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "87d2b4a0",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Modena",
+     "markets": [
+      "SC_336352"
+     ],
+     "name": "Segna Daniele Montevago (Modena)",
+     "p": 0.4254,
+     "fair": 2.35,
+     "min_odds": 2.47,
+     "real": null
+    }
+   ],
+   "prob": 0.4254,
+   "fair": 2.35,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "5c8d0e1c5f",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "9063079c",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Palermo",
+     "away": "Cremonese",
+     "markets": [
+      "SC_252291"
+     ],
+     "name": "Segna Dennis Johnsen (Palermo)",
+     "p": 0.4027,
+     "fair": 2.48,
+     "min_odds": 2.61,
+     "real": null
+    }
+   ],
+   "prob": 0.4027,
+   "fair": 2.48,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "8ea8ae4517",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4433,
+     "fair": 2.26,
+     "min_odds": 2.37,
+     "real": null
+    },
+    {
+     "fx": "242d98a0",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "home": "Verona",
+     "away": "Avellino",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.4415,
+     "fair": 2.27,
+     "min_odds": 2.38,
+     "real": null
+    }
+   ],
+   "prob": 0.1957,
+   "fair": 5.11,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "3335cc18f6",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4433,
+     "fair": 2.26,
+     "min_odds": 2.37,
+     "real": null
+    },
+    {
+     "fx": "242d98a0",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "home": "Verona",
+     "away": "Avellino",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.4415,
+     "fair": 2.27,
+     "min_odds": 2.38,
+     "real": null
+    },
+    {
+     "fx": "9a662f24",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "20:00",
+     "home": "West Ham",
+     "away": "Middlesbrough",
+     "markets": [
+      "SC_349181"
+     ],
+     "name": "Segna Will Lankshear (Middlesbrough)",
+     "p": 0.4292,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "87d2b4a0",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Modena",
+     "markets": [
+      "SC_336352"
+     ],
+     "name": "Segna Daniele Montevago (Modena)",
+     "p": 0.4254,
+     "fair": 2.35,
+     "min_odds": 2.47,
+     "real": null
+    }
+   ],
+   "prob": 0.584,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "7affa95942",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4433,
+     "fair": 2.26,
+     "min_odds": 2.37,
+     "real": null
+    },
+    {
+     "fx": "242d98a0",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "home": "Verona",
+     "away": "Avellino",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.4415,
+     "fair": 2.27,
+     "min_odds": 2.38,
+     "real": null
+    },
+    {
+     "fx": "9a662f24",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "20:00",
+     "home": "West Ham",
+     "away": "Middlesbrough",
+     "markets": [
+      "SC_349181"
+     ],
+     "name": "Segna Will Lankshear (Middlesbrough)",
+     "p": 0.4292,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "87d2b4a0",
+     "lg": "I2",
+     "date": "2026-12-08",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Modena",
+     "markets": [
+      "SC_336352"
+     ],
+     "name": "Segna Daniele Montevago (Modena)",
+     "p": 0.4254,
+     "fair": 2.35,
+     "min_odds": 2.47,
+     "real": null
+    },
+    {
+     "fx": "9063079c",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Palermo",
+     "away": "Cremonese",
+     "markets": [
+      "SC_252291"
+     ],
+     "name": "Segna Dennis Johnsen (Palermo)",
+     "p": 0.4027,
+     "fair": 2.48,
+     "min_odds": 2.61,
+     "real": null
+    },
+    {
+     "fx": "26039f7a",
+     "lg": "E1",
+     "date": "2026-12-08",
+     "time": "19:45",
+     "home": "Swansea",
+     "away": "Bolton",
+     "markets": [
+      "SC_322158"
+     ],
+     "name": "Segna Zan Vipotnik (Swansea)",
+     "p": 0.3947,
+     "fair": 2.53,
+     "min_odds": 2.66,
+     "real": null
+    }
+   ],
+   "prob": 0.5029,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-08",
    "status": "IN CORSO"
   }
  ]
