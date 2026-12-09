@@ -21901,9 +21901,9 @@
    "real": 2.79,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -21937,9 +21937,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -21973,9 +21973,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -22009,9 +22009,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -22081,9 +22081,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -22135,9 +22135,9 @@
    "real": null,
    "combos": 4,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -22171,9 +22171,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -22207,9 +22207,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -22315,9 +22315,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -22367,9 +22367,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-08",
    "status": "IN CORSO"
@@ -22574,6 +22574,664 @@
     "stagione"
    ],
    "created": "2026-12-08",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d9e37891a2",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "700d8d9d",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "19:45",
+     "home": "Preston",
+     "away": "Portsmouth",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.804,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "b484fd6b",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Catanzaro",
+     "away": "Virtus Entella",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "93fbe0ed",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Castellon",
+     "away": "Eibar",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8006,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "242d98a0",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "home": "Verona",
+     "away": "Avellino",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7991,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.4134,
+   "fair": 2.42,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a13a0b5451",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "c1b386f1",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Empoli",
+     "away": "Sudtirol",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7991,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7943,
+     "fair": 1.26,
+     "min_odds": 1.32,
+     "real": null
+    },
+    {
+     "fx": "87f0b86d",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "19:45",
+     "home": "Derby",
+     "away": "Bristol City",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7917,
+     "fair": 1.26,
+     "min_odds": 1.33,
+     "real": null
+    },
+    {
+     "fx": "a79b9ac3",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "19:45",
+     "home": "Lincoln",
+     "away": "Stoke",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7917,
+     "fair": 1.26,
+     "min_odds": 1.33,
+     "real": null
+    }
+   ],
+   "prob": 0.3978,
+   "fair": 2.51,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a744695740",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "700d8d9d",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "19:45",
+     "home": "Preston",
+     "away": "Portsmouth",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.804,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.804,
+   "fair": 1.24,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "bd7d9d982e",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "b484fd6b",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Catanzaro",
+     "away": "Virtus Entella",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.8038,
+   "fair": 1.24,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "b27e027ba2",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "93fbe0ed",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Castellon",
+     "away": "Eibar",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8006,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.8006,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "44123d81c2",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "242d98a0",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "home": "Verona",
+     "away": "Avellino",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7991,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.7991,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "799a9eb51f",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "c1b386f1",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Empoli",
+     "away": "Sudtirol",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7991,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.7991,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "8dfba14f02",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "a79b9ac3",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "19:45",
+     "home": "Lincoln",
+     "away": "Stoke",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6124,
+     "fair": 1.63,
+     "min_odds": 1.71,
+     "real": null
+    }
+   ],
+   "prob": 0.6124,
+   "fair": 1.63,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "53430164cf",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "5bfe3844",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Southampton",
+     "away": "Burnley",
+     "markets": [
+      "SC_205024"
+     ],
+     "name": "Segna Cyle Larin (Southampton)",
+     "p": 0.3354,
+     "fair": 2.98,
+     "min_odds": 3.13,
+     "real": null
+    }
+   ],
+   "prob": 0.3354,
+   "fair": 2.98,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "4fc4de3be5",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "35c36ab4",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Granada",
+     "away": "Tenerife",
+     "markets": [
+      "SC_276634"
+     ],
+     "name": "Segna Enric Gallego (Tenerife)",
+     "p": 0.3216,
+     "fair": 3.11,
+     "min_odds": 3.26,
+     "real": null
+    }
+   ],
+   "prob": 0.3216,
+   "fair": 3.11,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "7c57a08622",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4433,
+     "fair": 2.26,
+     "min_odds": 2.37,
+     "real": null
+    },
+    {
+     "fx": "242d98a0",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "home": "Verona",
+     "away": "Avellino",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.4415,
+     "fair": 2.27,
+     "min_odds": 2.38,
+     "real": null
+    },
+    {
+     "fx": "9063079c",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Palermo",
+     "away": "Cremonese",
+     "markets": [
+      "SC_252291"
+     ],
+     "name": "Segna Dennis Johnsen (Palermo)",
+     "p": 0.4027,
+     "fair": 2.48,
+     "min_odds": 2.61,
+     "real": null
+    },
+    {
+     "fx": "5bfe3844",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Southampton",
+     "away": "Burnley",
+     "markets": [
+      "SC_205024"
+     ],
+     "name": "Segna Cyle Larin (Southampton)",
+     "p": 0.3354,
+     "fair": 2.98,
+     "min_odds": 3.13,
+     "real": null
+    }
+   ],
+   "prob": 0.5352,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "bf6f025340",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "88c59736",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Arezzo",
+     "away": "Cesena",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4433,
+     "fair": 2.26,
+     "min_odds": 2.37,
+     "real": null
+    },
+    {
+     "fx": "242d98a0",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "18:00",
+     "home": "Verona",
+     "away": "Avellino",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.4415,
+     "fair": 2.27,
+     "min_odds": 2.38,
+     "real": null
+    },
+    {
+     "fx": "9063079c",
+     "lg": "I2",
+     "date": "2026-12-09",
+     "time": "19:00",
+     "home": "Palermo",
+     "away": "Cremonese",
+     "markets": [
+      "SC_252291"
+     ],
+     "name": "Segna Dennis Johnsen (Palermo)",
+     "p": 0.4027,
+     "fair": 2.48,
+     "min_odds": 2.61,
+     "real": null
+    },
+    {
+     "fx": "5bfe3844",
+     "lg": "E1",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Southampton",
+     "away": "Burnley",
+     "markets": [
+      "SC_205024"
+     ],
+     "name": "Segna Cyle Larin (Southampton)",
+     "p": 0.3354,
+     "fair": 2.98,
+     "min_odds": 3.13,
+     "real": null
+    },
+    {
+     "fx": "35c36ab4",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Granada",
+     "away": "Tenerife",
+     "markets": [
+      "SC_276634"
+     ],
+     "name": "Segna Enric Gallego (Tenerife)",
+     "p": 0.3216,
+     "fair": 3.11,
+     "min_odds": 3.26,
+     "real": null
+    },
+    {
+     "fx": "efe31f69",
+     "lg": "SP2",
+     "date": "2026-12-09",
+     "time": "20:00",
+     "home": "Andorra",
+     "away": "Mallorca",
+     "markets": [
+      "SC_331787"
+     ],
+     "name": "Segna Fuentes (Mallorca)",
+     "p": 0.3056,
+     "fair": 3.27,
+     "min_odds": 3.44,
+     "real": null
+    }
+   ],
+   "prob": 0.4036,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-09",
    "status": "IN CORSO"
   }
  ]
