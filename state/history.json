@@ -12478,7 +12478,8 @@
      "p": 0.4855,
      "fair": 2.06,
      "min_odds": 2.16,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.7283,
@@ -12492,7 +12493,8 @@
     "stagione"
    ],
    "created": "2026-11-27",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-11"
   },
   {
    "id": "3405fe7bae",
@@ -12857,7 +12859,8 @@
      "p": 0.4855,
      "fair": 2.06,
      "min_odds": 2.16,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.4855,
@@ -12870,7 +12873,7 @@
     "tutti"
    ],
    "created": "2026-11-28",
-   "status": "IN CORSO"
+   "status": "ANNULLATA"
   },
   {
    "id": "9d7047de85",
@@ -13043,7 +13046,8 @@
      "p": 0.4855,
      "fair": 2.06,
      "min_odds": 2.16,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.7243,
@@ -13057,7 +13061,8 @@
     "stagione"
    ],
    "created": "2026-11-28",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-11"
   },
   {
    "id": "7383b288c8",
@@ -13134,7 +13139,8 @@
      "p": 0.4855,
      "fair": 2.06,
      "min_odds": 2.16,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "ecebed66",
@@ -13184,7 +13190,8 @@
     "stagione"
    ],
    "created": "2026-11-28",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-11"
   },
   {
    "id": "d4fec0a1f8",
@@ -14228,7 +14235,8 @@
      "p": 0.4855,
      "fair": 2.06,
      "min_odds": 2.16,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.2755,
@@ -14241,7 +14249,8 @@
     "stagione"
    ],
    "created": "2026-11-29",
-   "status": "IN CORSO"
+   "status": "VINTA",
+   "settled": "2026-12-11"
   },
   {
    "id": "a3515b45ed",
@@ -14282,7 +14291,8 @@
      "p": 0.4855,
      "fair": 2.06,
      "min_odds": 2.16,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "af0f41aa",
@@ -14332,7 +14342,8 @@
     "stagione"
    ],
    "created": "2026-11-29",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-11"
   },
   {
    "id": "b286f4d358",
@@ -15206,7 +15217,8 @@
      "p": 0.4088,
      "fair": 2.45,
      "min_odds": 2.57,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.4088,
@@ -15219,7 +15231,7 @@
     "stagione"
    ],
    "created": "2026-11-30",
-   "status": "IN CORSO"
+   "status": "ANNULLATA"
   },
   {
    "id": "92406aa8a7",
@@ -15281,7 +15293,8 @@
      "p": 0.3771,
      "fair": 2.65,
      "min_odds": 2.78,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.3771,
@@ -15294,7 +15307,7 @@
     "stagione"
    ],
    "created": "2026-11-30",
-   "status": "IN CORSO"
+   "status": "ANNULLATA"
   },
   {
    "id": "092097153e",
@@ -15317,7 +15330,8 @@
      "p": 0.3758,
      "fair": 2.66,
      "min_odds": 2.79,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.3758,
@@ -15330,7 +15344,7 @@
     "stagione"
    ],
    "created": "2026-11-30",
-   "status": "IN CORSO"
+   "status": "ANNULLATA"
   },
   {
    "id": "f99442e1a4",
@@ -15353,7 +15367,8 @@
      "p": 0.4834,
      "fair": 2.07,
      "min_odds": 2.17,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "41772d52",
@@ -15369,7 +15384,8 @@
      "p": 0.4088,
      "fair": 2.45,
      "min_odds": 2.57,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.1976,
@@ -15382,7 +15398,7 @@
     "stagione"
    ],
    "created": "2026-11-30",
-   "status": "IN CORSO"
+   "status": "ANNULLATA"
   },
   {
    "id": "30accf1a76",
@@ -15405,7 +15421,8 @@
      "p": 0.4834,
      "fair": 2.07,
      "min_odds": 2.17,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "41772d52",
@@ -15421,7 +15438,8 @@
      "p": 0.4088,
      "fair": 2.45,
      "min_odds": 2.57,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "7963ec30",
@@ -15455,7 +15473,8 @@
      "p": 0.3771,
      "fair": 2.65,
      "min_odds": 2.78,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.5519,
@@ -15469,7 +15488,8 @@
     "stagione"
    ],
    "created": "2026-11-30",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-11"
   },
   {
    "id": "0eada1af59",
@@ -15492,7 +15512,8 @@
      "p": 0.4834,
      "fair": 2.07,
      "min_odds": 2.17,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "41772d52",
@@ -15508,7 +15529,8 @@
      "p": 0.4088,
      "fair": 2.45,
      "min_odds": 2.57,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "7963ec30",
@@ -15542,7 +15564,8 @@
      "p": 0.3771,
      "fair": 2.65,
      "min_odds": 2.78,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "34f9f86a",
@@ -15558,7 +15581,8 @@
      "p": 0.3758,
      "fair": 2.66,
      "min_odds": 2.79,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     },
     {
      "fx": "19e57f1a",
@@ -15574,7 +15598,8 @@
      "p": 0.2972,
      "fair": 3.36,
      "min_odds": 3.53,
-     "real": null
+     "real": null,
+     "esito": "ANN"
     }
    ],
    "prob": 0.4332,
@@ -15588,7 +15613,8 @@
     "stagione"
    ],
    "created": "2026-11-30",
-   "status": "IN CORSO"
+   "status": "PERSA",
+   "settled": "2026-12-11"
   },
   {
    "id": "54ce89b956",
@@ -23508,6 +23534,1407 @@
     "stagione"
    ],
    "created": "2026-12-10",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "dd6272c9d6",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "ca5ec47a",
+     "lg": "I2",
+     "date": "2026-12-12",
+     "time": "14:00",
+     "home": "Juve Stabia",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8393,
+     "fair": 1.19,
+     "min_odds": 1.25,
+     "real": null
+    },
+    {
+     "fx": "e14216df",
+     "lg": "D2",
+     "date": "2026-12-12",
+     "time": "12:00",
+     "home": "Holstein Kiel",
+     "away": "Hannover",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.823,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    },
+    {
+     "fx": "53b53e69",
+     "lg": "E0",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Arsenal",
+     "away": "Bournemouth",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.823,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    },
+    {
+     "fx": "a1abe0f9",
+     "lg": "B1",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "home": "Kortrijk",
+     "away": "Lommel SK",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8208,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    }
+   ],
+   "prob": 0.4666,
+   "fair": 2.14,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "229010ed55",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "6af4d45b",
+     "lg": "F1",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Lorient",
+     "away": "Lille",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8208,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    },
+    {
+     "fx": "bdf46025",
+     "lg": "G1",
+     "date": "2026-12-13",
+     "time": "17:30",
+     "home": "PAOK",
+     "away": "Panathinaikos",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8208,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    },
+    {
+     "fx": "58193c5d",
+     "lg": "I2",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Cremonese",
+     "away": "Carrarese",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8139,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    },
+    {
+     "fx": "7d5c49eb",
+     "lg": "I2",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "home": "Modena",
+     "away": "Catanzaro",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8139,
+     "fair": 1.23,
+     "min_odds": 1.29,
+     "real": null
+    }
+   ],
+   "prob": 0.4463,
+   "fair": 2.24,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "646870bf50",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "ca5ec47a",
+     "lg": "I2",
+     "date": "2026-12-12",
+     "time": "14:00",
+     "home": "Juve Stabia",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8393,
+     "fair": 1.19,
+     "min_odds": 1.25,
+     "real": null
+    }
+   ],
+   "prob": 0.8393,
+   "fair": 1.19,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "2f49b8a74a",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "e14216df",
+     "lg": "D2",
+     "date": "2026-12-12",
+     "time": "12:00",
+     "home": "Holstein Kiel",
+     "away": "Hannover",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.823,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    }
+   ],
+   "prob": 0.823,
+   "fair": 1.22,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "45bc21a2f9",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "53b53e69",
+     "lg": "E0",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Arsenal",
+     "away": "Bournemouth",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.823,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    }
+   ],
+   "prob": 0.823,
+   "fair": 1.22,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d0bb544b58",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "a1abe0f9",
+     "lg": "B1",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "home": "Kortrijk",
+     "away": "Lommel SK",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8208,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    }
+   ],
+   "prob": 0.8208,
+   "fair": 1.22,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "93ea2ed642",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "6af4d45b",
+     "lg": "F1",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Lorient",
+     "away": "Lille",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8208,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    }
+   ],
+   "prob": 0.8208,
+   "fair": 1.22,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e18ba1cfeb",
+   "kind": "singola",
+   "method": "BATISTUTA",
+   "title": "Batistuta: GG-GG / GG-NG / NG-GG",
+   "descr": "Si giocano le 3 combinazioni divise (calcolatore 'Contabilizzatore')",
+   "picks": [
+    {
+     "fx": "9b0c8739",
+     "lg": "N1",
+     "date": "2026-12-12",
+     "time": "15:30",
+     "home": "Utrecht",
+     "away": "For Sittard",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    }
+   ],
+   "prob": 0.5075,
+   "fair": 1.97,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "7d3b64c18a",
+   "kind": "singola",
+   "method": "BATISTUTA",
+   "title": "Batistuta: GG-GG / GG-NG / NG-GG",
+   "descr": "Si giocano le 3 combinazioni divise (calcolatore 'Contabilizzatore')",
+   "picks": [
+    {
+     "fx": "edde393d",
+     "lg": "N1",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "home": "Ajax",
+     "away": "Cambuur",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5007,
+     "fair": 2.0,
+     "min_odds": 2.1,
+     "real": null
+    }
+   ],
+   "prob": 0.5007,
+   "fair": 2.0,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "6d03cd7a3f",
+   "kind": "singola",
+   "method": "BATISTUTA",
+   "title": "Batistuta: GG-GG / GG-NG / NG-GG",
+   "descr": "Si giocano le 3 combinazioni divise (calcolatore 'Contabilizzatore')",
+   "picks": [
+    {
+     "fx": "5fa296b7",
+     "lg": "D1",
+     "date": "2026-12-13",
+     "time": "16:30",
+     "home": "Hoffenheim",
+     "away": "Bayern Munich",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4667,
+     "fair": 2.14,
+     "min_odds": 2.25,
+     "real": null
+    }
+   ],
+   "prob": 0.4667,
+   "fair": 2.14,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "73da681a84",
+   "kind": "singola",
+   "method": "BATISTUTA",
+   "title": "Batistuta: GG-GG / GG-NG / NG-GG",
+   "descr": "Si giocano le 3 combinazioni divise (calcolatore 'Contabilizzatore')",
+   "picks": [
+    {
+     "fx": "581f7a98",
+     "lg": "F1",
+     "date": "2026-12-12",
+     "time": "19:45",
+     "home": "Le Havre",
+     "away": "Le Mans",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4653,
+     "fair": 2.15,
+     "min_odds": 2.26,
+     "real": null
+    }
+   ],
+   "prob": 0.4653,
+   "fair": 2.15,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a6566159e0",
+   "kind": "singola",
+   "method": "BATISTUTA",
+   "title": "Batistuta: GG-GG / GG-NG / NG-GG",
+   "descr": "Si giocano le 3 combinazioni divise (calcolatore 'Contabilizzatore')",
+   "picks": [
+    {
+     "fx": "395d9c44",
+     "lg": "E0",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "home": "Ipswich",
+     "away": "Newcastle",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4642,
+     "fair": 2.15,
+     "min_odds": 2.26,
+     "real": null
+    }
+   ],
+   "prob": 0.4642,
+   "fair": 2.15,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "924fdae6a7",
+   "kind": "sistema",
+   "method": "BATISTUTA",
+   "title": "Sistema Batistuta 2 partite × 3 combinazioni",
+   "descr": "9 colonne: GG-GG / GG-NG / NG-GG per ogni partita",
+   "picks": [
+    {
+     "fx": "9b0c8739",
+     "lg": "N1",
+     "date": "2026-12-12",
+     "time": "15:30",
+     "home": "Utrecht",
+     "away": "For Sittard",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "edde393d",
+     "lg": "N1",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "home": "Ajax",
+     "away": "Cambuur",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5007,
+     "fair": 2.0,
+     "min_odds": 2.1,
+     "real": null
+    }
+   ],
+   "prob": 0.2541,
+   "fair": 3.94,
+   "real": null,
+   "combos": 9,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "b845461e05",
+   "kind": "sistema",
+   "method": "BATISTUTA",
+   "title": "Sistema Batistuta 3 partite × 3 combinazioni",
+   "descr": "27 colonne: GG-GG / GG-NG / NG-GG per ogni partita",
+   "picks": [
+    {
+     "fx": "9b0c8739",
+     "lg": "N1",
+     "date": "2026-12-12",
+     "time": "15:30",
+     "home": "Utrecht",
+     "away": "For Sittard",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5075,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "edde393d",
+     "lg": "N1",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "home": "Ajax",
+     "away": "Cambuur",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.5007,
+     "fair": 2.0,
+     "min_odds": 2.1,
+     "real": null
+    },
+    {
+     "fx": "5fa296b7",
+     "lg": "D1",
+     "date": "2026-12-13",
+     "time": "16:30",
+     "home": "Hoffenheim",
+     "away": "Bayern Munich",
+     "markets": [
+      "BAT"
+     ],
+     "name": "GG in almeno un tempo (Batistuta)",
+     "p": 0.4667,
+     "fair": 2.14,
+     "min_odds": 2.25,
+     "real": null
+    }
+   ],
+   "prob": 0.1186,
+   "fair": 8.43,
+   "real": null,
+   "combos": 27,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "26e88dfb65",
+   "kind": "multipla",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu multipla Under 2.5",
+   "descr": "Partite con media Batistuta bassa, quota ~2",
+   "picks": [
+    {
+     "fx": "6af4d45b",
+     "lg": "F1",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Lorient",
+     "away": "Lille",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5909,
+     "fair": 1.69,
+     "min_odds": 1.78,
+     "real": 1.57
+    },
+    {
+     "fx": "1630f1fc",
+     "lg": "E0",
+     "date": "2026-12-14",
+     "time": "20:00",
+     "home": "Hull",
+     "away": "Tottenham",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5871,
+     "fair": 1.7,
+     "min_odds": 1.79,
+     "real": 1.86
+    }
+   ],
+   "prob": 0.3469,
+   "fair": 2.88,
+   "real": 2.92,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "73d2c839c1",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "eca32a62",
+     "lg": "SP2",
+     "date": "2026-12-11",
+     "time": "19:30",
+     "home": "Almeria",
+     "away": "Albacete",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6364,
+     "fair": 1.57,
+     "min_odds": 1.65,
+     "real": null
+    }
+   ],
+   "prob": 0.6364,
+   "fair": 1.57,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "891fbf143a",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "b51569d2",
+     "lg": "E0",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Brighton",
+     "away": "Everton",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6364,
+     "fair": 1.57,
+     "min_odds": 1.65,
+     "real": null
+    }
+   ],
+   "prob": 0.6364,
+   "fair": 1.57,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "9d89274881",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "6af4d45b",
+     "lg": "F1",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Lorient",
+     "away": "Lille",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6339,
+     "fair": 1.58,
+     "min_odds": 1.66,
+     "real": null
+    }
+   ],
+   "prob": 0.6339,
+   "fair": 1.58,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "ecaced959d",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "f124090f",
+     "lg": "E2",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "home": "Bradford",
+     "away": "AFC Wimbledon",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.632,
+     "fair": 1.58,
+     "min_odds": 1.66,
+     "real": null
+    }
+   ],
+   "prob": 0.632,
+   "fair": 1.58,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "77ec6d8b67",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "e14216df",
+     "lg": "D2",
+     "date": "2026-12-12",
+     "time": "12:00",
+     "home": "Holstein Kiel",
+     "away": "Hannover",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6257,
+     "fair": 1.6,
+     "min_odds": 1.68,
+     "real": null
+    }
+   ],
+   "prob": 0.6257,
+   "fair": 1.6,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d7373ae6ee",
+   "kind": "sistema",
+   "method": "RADUCIOIU",
+   "title": "Sistema Risultato Esatto 2 partite × 2 gruppi",
+   "descr": "4 colonne, come il foglio 'Contab Sistema RE'",
+   "picks": [
+    {
+     "fx": "eca32a62",
+     "lg": "SP2",
+     "date": "2026-12-11",
+     "time": "19:30",
+     "home": "Almeria",
+     "away": "Albacete",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5225,
+     "fair": 1.91,
+     "min_odds": 2.01,
+     "real": null
+    },
+    {
+     "fx": "b51569d2",
+     "lg": "E0",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "home": "Brighton",
+     "away": "Everton",
+     "markets": [
+      "RE_X",
+      "RE_C"
+     ],
+     "name": "Ris. esatto 0-0 / 1-1 / 2-2 oppure Ris. esatto 1-0 / 2-0 / 2-1",
+     "p": 0.5168,
+     "fair": 1.93,
+     "min_odds": 2.03,
+     "real": null
+    }
+   ],
+   "prob": 0.27,
+   "fair": 3.7,
+   "real": null,
+   "combos": 4,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d38b856f0e",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "f2a1d0be",
+     "lg": "G1",
+     "date": "2026-12-13",
+     "time": "17:00",
+     "home": "AEK",
+     "away": "Volos NFC",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.622,
+     "fair": 1.61,
+     "min_odds": 1.69,
+     "real": null
+    }
+   ],
+   "prob": 0.622,
+   "fair": 1.61,
+   "real": null,
+   "combos": null,
+   "set": [
+    "affidabili"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a87a16b6c5",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "b19ebca9",
+     "lg": "D1",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "home": "Werder Bremen",
+     "away": "Leverkusen",
+     "markets": [
+      "SC_170257"
+     ],
+     "name": "Segna Niclas Füllkrug (Werder Bremen)",
+     "p": 0.5718,
+     "fair": 1.75,
+     "min_odds": 1.84,
+     "real": null
+    }
+   ],
+   "prob": 0.5718,
+   "fair": 1.75,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "ae88dd0854",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "7596ee31",
+     "lg": "F1",
+     "date": "2026-12-13",
+     "time": "16:15",
+     "home": "Rennes",
+     "away": "Monaco",
+     "markets": [
+      "SC_323850"
+     ],
+     "name": "Segna Esteban Lepaul (Rennes)",
+     "p": 0.4869,
+     "fair": 2.05,
+     "min_odds": 2.16,
+     "real": null
+    }
+   ],
+   "prob": 0.4869,
+   "fair": 2.05,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "64fcbd3b6e",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "92c99a89",
+     "lg": "I1",
+     "date": "2026-12-14",
+     "time": "19:45",
+     "home": "Juventus",
+     "away": "Monza",
+     "markets": [
+      "SC_384482"
+     ],
+     "name": "Segna Gustavo Varela (Monza)",
+     "p": 0.4773,
+     "fair": 2.1,
+     "min_odds": 2.2,
+     "real": null
+    }
+   ],
+   "prob": 0.4773,
+   "fair": 2.1,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "529a7eef86",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "c5e2f063",
+     "lg": "N1",
+     "date": "2026-12-13",
+     "time": "13:30",
+     "home": "Groningen",
+     "away": "Feyenoord",
+     "markets": [
+      "SC_351290"
+     ],
+     "name": "Segna Thom Van Bergen (Groningen)",
+     "p": 0.4749,
+     "fair": 2.11,
+     "min_odds": 2.21,
+     "real": null
+    }
+   ],
+   "prob": 0.4749,
+   "fair": 2.11,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e6d67dc4fe",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "733e4264",
+     "lg": "E0",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "home": "Crystal Palace",
+     "away": "Man United",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4726,
+     "fair": 2.12,
+     "min_odds": 2.22,
+     "real": null
+    }
+   ],
+   "prob": 0.4726,
+   "fair": 2.12,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "0164d3fce9",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "b19ebca9",
+     "lg": "D1",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "home": "Werder Bremen",
+     "away": "Leverkusen",
+     "markets": [
+      "SC_170257"
+     ],
+     "name": "Segna Niclas Füllkrug (Werder Bremen)",
+     "p": 0.5718,
+     "fair": 1.75,
+     "min_odds": 1.84,
+     "real": null
+    },
+    {
+     "fx": "7596ee31",
+     "lg": "F1",
+     "date": "2026-12-13",
+     "time": "16:15",
+     "home": "Rennes",
+     "away": "Monaco",
+     "markets": [
+      "SC_323850"
+     ],
+     "name": "Segna Esteban Lepaul (Rennes)",
+     "p": 0.4869,
+     "fair": 2.05,
+     "min_odds": 2.16,
+     "real": null
+    }
+   ],
+   "prob": 0.2784,
+   "fair": 3.59,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "0888114bef",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "b19ebca9",
+     "lg": "D1",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "home": "Werder Bremen",
+     "away": "Leverkusen",
+     "markets": [
+      "SC_170257"
+     ],
+     "name": "Segna Niclas Füllkrug (Werder Bremen)",
+     "p": 0.5718,
+     "fair": 1.75,
+     "min_odds": 1.84,
+     "real": null
+    },
+    {
+     "fx": "7596ee31",
+     "lg": "F1",
+     "date": "2026-12-13",
+     "time": "16:15",
+     "home": "Rennes",
+     "away": "Monaco",
+     "markets": [
+      "SC_323850"
+     ],
+     "name": "Segna Esteban Lepaul (Rennes)",
+     "p": 0.4869,
+     "fair": 2.05,
+     "min_odds": 2.16,
+     "real": null
+    },
+    {
+     "fx": "92c99a89",
+     "lg": "I1",
+     "date": "2026-12-14",
+     "time": "19:45",
+     "home": "Juventus",
+     "away": "Monza",
+     "markets": [
+      "SC_384482"
+     ],
+     "name": "Segna Gustavo Varela (Monza)",
+     "p": 0.4773,
+     "fair": 2.1,
+     "min_odds": 2.2,
+     "real": null
+    },
+    {
+     "fx": "c5e2f063",
+     "lg": "N1",
+     "date": "2026-12-13",
+     "time": "13:30",
+     "home": "Groningen",
+     "away": "Feyenoord",
+     "markets": [
+      "SC_351290"
+     ],
+     "name": "Segna Thom Van Bergen (Groningen)",
+     "p": 0.4749,
+     "fair": 2.11,
+     "min_odds": 2.21,
+     "real": null
+    }
+   ],
+   "prob": 0.6923,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "3f2144b320",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "b19ebca9",
+     "lg": "D1",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "home": "Werder Bremen",
+     "away": "Leverkusen",
+     "markets": [
+      "SC_170257"
+     ],
+     "name": "Segna Niclas Füllkrug (Werder Bremen)",
+     "p": 0.5718,
+     "fair": 1.75,
+     "min_odds": 1.84,
+     "real": null
+    },
+    {
+     "fx": "7596ee31",
+     "lg": "F1",
+     "date": "2026-12-13",
+     "time": "16:15",
+     "home": "Rennes",
+     "away": "Monaco",
+     "markets": [
+      "SC_323850"
+     ],
+     "name": "Segna Esteban Lepaul (Rennes)",
+     "p": 0.4869,
+     "fair": 2.05,
+     "min_odds": 2.16,
+     "real": null
+    },
+    {
+     "fx": "92c99a89",
+     "lg": "I1",
+     "date": "2026-12-14",
+     "time": "19:45",
+     "home": "Juventus",
+     "away": "Monza",
+     "markets": [
+      "SC_384482"
+     ],
+     "name": "Segna Gustavo Varela (Monza)",
+     "p": 0.4773,
+     "fair": 2.1,
+     "min_odds": 2.2,
+     "real": null
+    },
+    {
+     "fx": "c5e2f063",
+     "lg": "N1",
+     "date": "2026-12-13",
+     "time": "13:30",
+     "home": "Groningen",
+     "away": "Feyenoord",
+     "markets": [
+      "SC_351290"
+     ],
+     "name": "Segna Thom Van Bergen (Groningen)",
+     "p": 0.4749,
+     "fair": 2.11,
+     "min_odds": 2.21,
+     "real": null
+    },
+    {
+     "fx": "733e4264",
+     "lg": "E0",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "home": "Crystal Palace",
+     "away": "Man United",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4726,
+     "fair": 2.12,
+     "min_odds": 2.22,
+     "real": null
+    },
+    {
+     "fx": "aba78953",
+     "lg": "T1",
+     "date": "2026-12-14",
+     "time": "17:00",
+     "home": "Gaziantep",
+     "away": "Besiktas",
+     "markets": [
+      "SC_235677"
+     ],
+     "name": "Segna Dusan Vlahovic (Besiktas)",
+     "p": 0.4725,
+     "fair": 2.12,
+     "min_odds": 2.22,
+     "real": null
+    }
+   ],
+   "prob": 0.6428,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-11",
    "status": "IN CORSO"
   }
  ]
