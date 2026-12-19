@@ -27849,6 +27849,7 @@
    "combos": null,
    "set": [
     "affidabili",
+    "menu",
     "stagione",
     "tutti"
    ],
@@ -28648,6 +28649,342 @@
    ],
    "prob": 0.3359,
    "fair": 2.98,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-19",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a9ea282f0d",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "fd819c88",
+     "lg": "D1",
+     "date": "2026-12-19",
+     "time": "14:30",
+     "home": "Leverkusen",
+     "away": "Ein Frankfurt",
+     "markets": [
+      "SC_212330"
+     ],
+     "name": "Segna Patrik Schick (Leverkusen)",
+     "p": 0.5196,
+     "fair": 1.92,
+     "min_odds": 2.02,
+     "real": null
+    }
+   ],
+   "prob": 0.5196,
+   "fair": 1.92,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-19",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "26b526368a",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "7e0030a8",
+     "lg": "SP1",
+     "date": "2026-12-19",
+     "time": "20:00",
+     "home": "Barcelona",
+     "away": "Sociedad",
+     "markets": [
+      "SC_231050"
+     ],
+     "name": "Segna Raphinha (Barcelona)",
+     "p": 0.5828,
+     "fair": 1.72,
+     "min_odds": 1.8,
+     "real": null
+    },
+    {
+     "fx": "f1436c31",
+     "lg": "N1",
+     "date": "2026-12-20",
+     "time": "13:30",
+     "home": "Cambuur",
+     "away": "Groningen",
+     "markets": [
+      "SC_351290"
+     ],
+     "name": "Segna Thom Van Bergen (Groningen)",
+     "p": 0.562,
+     "fair": 1.78,
+     "min_odds": 1.87,
+     "real": null
+    },
+    {
+     "fx": "c009bc3a",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "18:45",
+     "home": "Rio Ave",
+     "away": "Benfica",
+     "markets": [
+      "SC_220819"
+     ],
+     "name": "Segna Vangelis Pavlidis (Benfica)",
+     "p": 0.5223,
+     "fair": 1.91,
+     "min_odds": 2.01,
+     "real": null
+    },
+    {
+     "fx": "fd819c88",
+     "lg": "D1",
+     "date": "2026-12-19",
+     "time": "14:30",
+     "home": "Leverkusen",
+     "away": "Ein Frankfurt",
+     "markets": [
+      "SC_212330"
+     ],
+     "name": "Segna Patrik Schick (Leverkusen)",
+     "p": 0.5196,
+     "fair": 1.92,
+     "min_odds": 2.02,
+     "real": null
+    }
+   ],
+   "prob": 0.7545,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-19",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "4afe2b553b",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "7e0030a8",
+     "lg": "SP1",
+     "date": "2026-12-19",
+     "time": "20:00",
+     "home": "Barcelona",
+     "away": "Sociedad",
+     "markets": [
+      "SC_231050"
+     ],
+     "name": "Segna Raphinha (Barcelona)",
+     "p": 0.5828,
+     "fair": 1.72,
+     "min_odds": 1.8,
+     "real": null
+    },
+    {
+     "fx": "f1436c31",
+     "lg": "N1",
+     "date": "2026-12-20",
+     "time": "13:30",
+     "home": "Cambuur",
+     "away": "Groningen",
+     "markets": [
+      "SC_351290"
+     ],
+     "name": "Segna Thom Van Bergen (Groningen)",
+     "p": 0.562,
+     "fair": 1.78,
+     "min_odds": 1.87,
+     "real": null
+    },
+    {
+     "fx": "c009bc3a",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "18:45",
+     "home": "Rio Ave",
+     "away": "Benfica",
+     "markets": [
+      "SC_220819"
+     ],
+     "name": "Segna Vangelis Pavlidis (Benfica)",
+     "p": 0.5223,
+     "fair": 1.91,
+     "min_odds": 2.01,
+     "real": null
+    },
+    {
+     "fx": "fd819c88",
+     "lg": "D1",
+     "date": "2026-12-19",
+     "time": "14:30",
+     "home": "Leverkusen",
+     "away": "Ein Frankfurt",
+     "markets": [
+      "SC_212330"
+     ],
+     "name": "Segna Patrik Schick (Leverkusen)",
+     "p": 0.5196,
+     "fair": 1.92,
+     "min_odds": 2.02,
+     "real": null
+    },
+    {
+     "fx": "ee3f5a23",
+     "lg": "I1",
+     "date": "2026-12-20",
+     "time": "14:00",
+     "home": "Venezia",
+     "away": "Monza",
+     "markets": [
+      "SC_384482"
+     ],
+     "name": "Segna Gustavo Varela (Monza)",
+     "p": 0.508,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "14e4dc22",
+     "lg": "I1",
+     "date": "2026-12-19",
+     "time": "19:45",
+     "home": "Roma",
+     "away": "Juventus",
+     "markets": [
+      "SC_259481"
+     ],
+     "name": "Segna Donyell Malen (Roma)",
+     "p": 0.5067,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    }
+   ],
+   "prob": 0.7173,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-19",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "452f8bad8f",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a quota 3",
+   "descr": "Le fasce Multigol più sicure, quota equa più vicina a 3",
+   "picks": [
+    {
+     "fx": "a631be5c",
+     "lg": "I1",
+     "date": "2026-12-20",
+     "time": "11:30",
+     "home": "Fiorentina",
+     "away": "Bologna",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "9a82f556",
+     "lg": "E0",
+     "date": "2026-12-20",
+     "time": "14:00",
+     "home": "Nott'm Forest",
+     "away": "Everton",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "7b421896",
+     "lg": "I1",
+     "date": "2026-12-20",
+     "time": "14:00",
+     "home": "Torino",
+     "away": "Cagliari",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "8890e624",
+     "lg": "G1",
+     "date": "2026-12-20",
+     "time": "15:30",
+     "home": "Panathinaikos",
+     "away": "Iraklis",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8024,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "17cacd49",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "20:45",
+     "home": "Famalicao",
+     "away": "Porto",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8024,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.3344,
+   "fair": 2.99,
    "real": null,
    "combos": null,
    "set": [
