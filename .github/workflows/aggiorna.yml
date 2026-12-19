@@ -2,11 +2,17 @@ name: Aggiornamento giornaliero
 
 on:
   schedule:
-    - cron: "0 6 * * *"    # ogni giorno alle 6:00 UTC (7:00 in Italia d'inverno, 8:00 d'estate)
+    # 4 volte al giorno (ore UTC; in Italia +1 d'inverno, +2 d'estate). GitHub a volte ritarda o salta un giro:
+    # con più giri l'app resta aggiornata, e quello del pomeriggio prende il calendario del weekend (esce il venerdì verso le 14-15).
+    - cron: "23 4,10,14,18 * * *"
   workflow_dispatch: {}     # pulsante "Run workflow" per aggiornare a mano
 
 permissions:
   contents: write
+
+concurrency:            # mai due aggiornamenti insieme
+  group: aggiorna
+  cancel-in-progress: false
 
 jobs:
   aggiorna:
@@ -28,5 +34,6 @@ jobs:
           git config user.name "multigol-bot"
           git config user.email "actions@users.noreply.github.com"
           git add docs state data/backtest.json
-          git diff --cached --quiet || git commit -m "Aggiornamento $(date +%d/%m/%Y)"
+          git diff --cached --quiet || git commit -m "Aggiornamento $(date +%d/%m/%Y %H:%M)"
+          git pull --rebase -X theirs || true   # se nel frattempo è arrivato un aggiornamento dal PC
           git push
