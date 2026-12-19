@@ -424,7 +424,7 @@
     if (sc) sc.onchange = () => { state.calMk = sc.value; render(); };
     if (state.tab === "calcolatori") { main.querySelectorAll("input,textarea").forEach((i) => (i.oninput = calc)); calc(); }
   }
-  window.MG = { D, state, views, inSet, campChips, esc, pct, q2, eur, lgName, fdate, badge, render, ko, hm, started, startedTag,
+  window.MG = { D, state, views, inSet, campChips, slipHtml, esc, pct, q2, eur, lgName, fdate, badge, render, ko, hm, started, startedTag,
     goTab(t) { state.tab = t; document.querySelectorAll(".tabs button").forEach((x) => x.classList.toggle("on", x.dataset.tab === t)); render(); window.scrollTo(0, 0); } };
   document.addEventListener("DOMContentLoaded", render);
 

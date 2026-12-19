@@ -9,10 +9,11 @@ import json
 import os
 import sys
 from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
 from engine import backtest, calibration, data, exact, reliability, replay, scorers, tracker
 from engine.markets import MARKETS
-from engine.slips import build_scorer_slips, build_slips
+from engine.slips import build_scorer_slips, build_selection, build_slips
 from engine.stats import TeamIndex, estimate, league_summary, team_table
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -141,6 +142,17 @@ def main():
     for s in sslips:
         s["set"] = ["tutti", "affidabili", "stagione"]
     slips += sslips
+    # --- selezione del giorno (scheda "⭐ Selezione"): serie "menu", non compare in Bollette ----------
+    sel, sel_roles = build_selection(fixtures, players, cfg, excl, today.isoformat(),
+                                     datetime.now(ZoneInfo("Europe/London")).strftime("%H:%M") if sys.argv[1:] == [] else "")
+    by_id = {s["id"]: s for s in slips}
+    for s in sel:
+        if s["id"] in by_id:            # uguale a una bolletta che c'è già: la metto anche nella selezione
+            by_id[s["id"]]["set"].append("menu")
+        else:
+            s["set"] = ["menu"]
+            slips.append(s)
+    print(f"  selezione del giorno: {', '.join(sel_roles)}")
     print(f"  marcatori: {sum(len(v) for x in players.values() for v in x.values())} giocatori in {len(players)} partite, {len(sslips)} bollette")
     print(f"  {sum('tutti' in s['set'] for s in slips)} bollette create (+{sum('tutti' not in s['set'] for s in slips)} solo nelle serie dei campionati affidabili)")
 
@@ -167,6 +179,7 @@ def main():
         "config": cfg,
         "mercati": {**{m[0]: m[1] for m in MARKETS}, "RS": "Risultato esatto (singolo)", **re_names, **sc_names},
         "marcatori": players,
+        "selezione": sel_roles,
         "partite": fixtures,
         "consigli": tips,
         "bollette": slips,
