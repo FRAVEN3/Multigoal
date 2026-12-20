@@ -30157,7 +30157,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "menu"
+    "affidabili",
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-20",
    "status": "IN CORSO"
@@ -30252,6 +30255,325 @@
    ],
    "prob": 0.3127,
    "fair": 3.2,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-20",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a26e15992d",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "f1436c31",
+     "lg": "N1",
+     "date": "2026-12-20",
+     "time": "13:30",
+     "home": "Cambuur",
+     "away": "Groningen",
+     "markets": [
+      "SC_351290"
+     ],
+     "name": "Segna Thom Van Bergen (Groningen)",
+     "p": 0.562,
+     "fair": 1.78,
+     "min_odds": 1.87,
+     "real": null
+    },
+    {
+     "fx": "c009bc3a",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "18:45",
+     "home": "Rio Ave",
+     "away": "Benfica",
+     "markets": [
+      "SC_220819"
+     ],
+     "name": "Segna Vangelis Pavlidis (Benfica)",
+     "p": 0.5223,
+     "fair": 1.91,
+     "min_odds": 2.01,
+     "real": null
+    },
+    {
+     "fx": "ee3f5a23",
+     "lg": "I1",
+     "date": "2026-12-20",
+     "time": "14:00",
+     "home": "Venezia",
+     "away": "Monza",
+     "markets": [
+      "SC_384482"
+     ],
+     "name": "Segna Gustavo Varela (Monza)",
+     "p": 0.508,
+     "fair": 1.97,
+     "min_odds": 2.07,
+     "real": null
+    },
+    {
+     "fx": "73f267a2",
+     "lg": "T1",
+     "date": "2026-12-20",
+     "time": "16:00",
+     "home": "Besiktas",
+     "away": "Rizespor",
+     "markets": [
+      "SC_235677"
+     ],
+     "name": "Segna Dusan Vlahovic (Besiktas)",
+     "p": 0.4999,
+     "fair": 2.0,
+     "min_odds": 2.1,
+     "real": null
+    },
+    {
+     "fx": "66dcc754",
+     "lg": "I2",
+     "date": "2026-12-20",
+     "time": "16:15",
+     "home": "Palermo",
+     "away": "Virtus Entella",
+     "markets": [
+      "SC_252291"
+     ],
+     "name": "Segna Dennis Johnsen (Palermo)",
+     "p": 0.4445,
+     "fair": 2.25,
+     "min_odds": 2.36,
+     "real": null
+    },
+    {
+     "fx": "9ad09c1c",
+     "lg": "SP1",
+     "date": "2026-12-20",
+     "time": "13:00",
+     "home": "Vallecano",
+     "away": "Malaga",
+     "markets": [
+      "SC_373542"
+     ],
+     "name": "Segna Adrián Niño (Malaga)",
+     "p": 0.4365,
+     "fair": 2.29,
+     "min_odds": 2.41,
+     "real": null
+    }
+   ],
+   "prob": 0.6485,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-20",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "0062a24666",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola del giorno",
+   "descr": "La giocata più sicura dei prossimi 2 giorni che paga almeno 1,25",
+   "picks": [
+    {
+     "fx": "17cacd49",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "20:45",
+     "home": "Famalicao",
+     "away": "Porto",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8024,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.8024,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-20",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "104b750f4b",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Doppia del giorno",
+   "descr": "Le due giocate più probabili dopo la singola",
+   "picks": [
+    {
+     "fx": "c009bc3a",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "18:45",
+     "home": "Rio Ave",
+     "away": "Benfica",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7908,
+     "fair": 1.26,
+     "min_odds": 1.33,
+     "real": null
+    },
+    {
+     "fx": "e98157f5",
+     "lg": "SP2",
+     "date": "2026-12-21",
+     "time": "19:30",
+     "home": "Celta B",
+     "away": "Eldense",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7822,
+     "fair": 1.28,
+     "min_odds": 1.34,
+     "real": null
+    }
+   ],
+   "prob": 0.6186,
+   "fair": 1.62,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-20",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "6e148ae30f",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Marcatore n.2",
+   "descr": "2° marcatore più probabile dei prossimi 2 giorni",
+   "picks": [
+    {
+     "fx": "7e2c03e9",
+     "lg": "E0",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "markets": [
+      "SC_304871"
+     ],
+     "name": "Segna Emmanuel Emegha (Chelsea)",
+     "p": 0.3975,
+     "fair": 2.52,
+     "min_odds": 2.64,
+     "real": null
+    }
+   ],
+   "prob": 0.3975,
+   "fair": 2.52,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-20",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "dc50a96de0",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Marcatore n.3",
+   "descr": "3° marcatore più probabile dei prossimi 2 giorni",
+   "picks": [
+    {
+     "fx": "831bca82",
+     "lg": "T1",
+     "date": "2026-12-21",
+     "time": "17:00",
+     "home": "Trabzonspor",
+     "away": "Kocaelispor",
+     "markets": [
+      "SC_173896"
+     ],
+     "name": "Segna Mohamed Salah (Trabzonspor)",
+     "p": 0.3864,
+     "fair": 2.59,
+     "min_odds": 2.72,
+     "real": null
+    }
+   ],
+   "prob": 0.3864,
+   "fair": 2.59,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-20",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "c7d310338a",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a quota 3",
+   "descr": "Le fasce Multigol più sicure, quota equa più vicina a 3",
+   "picks": [
+    {
+     "fx": "d96ed2d7",
+     "lg": "SP1",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "home": "Ath Bilbao",
+     "away": "Betis",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7754,
+     "fair": 1.29,
+     "min_odds": 1.35,
+     "real": null
+    },
+    {
+     "fx": "7e2c03e9",
+     "lg": "E0",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7681,
+     "fair": 1.3,
+     "min_odds": 1.37,
+     "real": null
+    }
+   ],
+   "prob": 0.5956,
+   "fair": 1.68,
    "real": null,
    "combos": null,
    "set": [
