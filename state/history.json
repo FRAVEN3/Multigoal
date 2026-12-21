@@ -30668,8 +30668,8 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -30703,9 +30703,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -30739,9 +30739,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -30775,8 +30775,8 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
-    "affidabili"
+    "affidabili",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -30810,8 +30810,8 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -30845,9 +30845,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -30881,9 +30881,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -30917,9 +30917,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -30971,9 +30971,9 @@
    "real": null,
    "combos": 4,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -31108,9 +31108,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -31144,9 +31144,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-21",
    "status": "IN CORSO"
@@ -31393,6 +31393,296 @@
     }
    ],
    "prob": 0.3924,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-21",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "66e99670a6",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "7e2c03e9",
+     "lg": "E0",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "markets": [
+      "SC_308524"
+     ],
+     "name": "Segna Nicolas Jackson (Aston Villa)",
+     "p": 0.3504,
+     "fair": 2.85,
+     "min_odds": 3.0,
+     "real": null
+    }
+   ],
+   "prob": 0.3504,
+   "fair": 2.85,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-21",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e32c19768a",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "c009bc3a",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "18:45",
+     "home": "Rio Ave",
+     "away": "Benfica",
+     "markets": [
+      "SC_220819"
+     ],
+     "name": "Segna Vangelis Pavlidis (Benfica)",
+     "p": 0.5223,
+     "fair": 1.91,
+     "min_odds": 2.01,
+     "real": null
+    },
+    {
+     "fx": "831bca82",
+     "lg": "T1",
+     "date": "2026-12-21",
+     "time": "17:00",
+     "home": "Trabzonspor",
+     "away": "Kocaelispor",
+     "markets": [
+      "SC_173896"
+     ],
+     "name": "Segna Mohamed Salah (Trabzonspor)",
+     "p": 0.3864,
+     "fair": 2.59,
+     "min_odds": 2.72,
+     "real": null
+    }
+   ],
+   "prob": 0.2018,
+   "fair": 4.95,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-21",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "5f88eaa55f",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "c009bc3a",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "18:45",
+     "home": "Rio Ave",
+     "away": "Benfica",
+     "markets": [
+      "SC_220819"
+     ],
+     "name": "Segna Vangelis Pavlidis (Benfica)",
+     "p": 0.5223,
+     "fair": 1.91,
+     "min_odds": 2.01,
+     "real": null
+    },
+    {
+     "fx": "831bca82",
+     "lg": "T1",
+     "date": "2026-12-21",
+     "time": "17:00",
+     "home": "Trabzonspor",
+     "away": "Kocaelispor",
+     "markets": [
+      "SC_173896"
+     ],
+     "name": "Segna Mohamed Salah (Trabzonspor)",
+     "p": 0.3864,
+     "fair": 2.59,
+     "min_odds": 2.72,
+     "real": null
+    },
+    {
+     "fx": "7e2c03e9",
+     "lg": "E0",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "markets": [
+      "SC_308524"
+     ],
+     "name": "Segna Nicolas Jackson (Aston Villa)",
+     "p": 0.3504,
+     "fair": 2.85,
+     "min_odds": 3.0,
+     "real": null
+    },
+    {
+     "fx": "e98157f5",
+     "lg": "SP2",
+     "date": "2026-12-21",
+     "time": "19:30",
+     "home": "Celta B",
+     "away": "Eldense",
+     "markets": [
+      "SC_367442"
+     ],
+     "name": "Segna Alvaro Marin (Celta B)",
+     "p": 0.3422,
+     "fair": 2.92,
+     "min_odds": 3.07,
+     "real": null
+    }
+   ],
+   "prob": 0.5262,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-21",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "4f9df22a63",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "c009bc3a",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "18:45",
+     "home": "Rio Ave",
+     "away": "Benfica",
+     "markets": [
+      "SC_220819"
+     ],
+     "name": "Segna Vangelis Pavlidis (Benfica)",
+     "p": 0.5223,
+     "fair": 1.91,
+     "min_odds": 2.01,
+     "real": null
+    },
+    {
+     "fx": "831bca82",
+     "lg": "T1",
+     "date": "2026-12-21",
+     "time": "17:00",
+     "home": "Trabzonspor",
+     "away": "Kocaelispor",
+     "markets": [
+      "SC_173896"
+     ],
+     "name": "Segna Mohamed Salah (Trabzonspor)",
+     "p": 0.3864,
+     "fair": 2.59,
+     "min_odds": 2.72,
+     "real": null
+    },
+    {
+     "fx": "7e2c03e9",
+     "lg": "E0",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "markets": [
+      "SC_308524"
+     ],
+     "name": "Segna Nicolas Jackson (Aston Villa)",
+     "p": 0.3504,
+     "fair": 2.85,
+     "min_odds": 3.0,
+     "real": null
+    },
+    {
+     "fx": "e98157f5",
+     "lg": "SP2",
+     "date": "2026-12-21",
+     "time": "19:30",
+     "home": "Celta B",
+     "away": "Eldense",
+     "markets": [
+      "SC_367442"
+     ],
+     "name": "Segna Alvaro Marin (Celta B)",
+     "p": 0.3422,
+     "fair": 2.92,
+     "min_odds": 3.07,
+     "real": null
+    },
+    {
+     "fx": "17cacd49",
+     "lg": "P1",
+     "date": "2026-12-21",
+     "time": "20:45",
+     "home": "Famalicao",
+     "away": "Porto",
+     "markets": [
+      "SC_304317"
+     ],
+     "name": "Segna Georgios Koutsias (Famalicao)",
+     "p": 0.2974,
+     "fair": 3.36,
+     "min_odds": 3.53,
+     "real": null
+    },
+    {
+     "fx": "d96ed2d7",
+     "lg": "SP1",
+     "date": "2026-12-21",
+     "time": "20:00",
+     "home": "Ath Bilbao",
+     "away": "Betis",
+     "markets": [
+      "SC_214412"
+     ],
+     "name": "Segna Iñaki Williams (Ath Bilbao)",
+     "p": 0.2411,
+     "fair": 4.15,
+     "min_odds": 4.36,
+     "real": null
+    }
+   ],
+   "prob": 0.3645,
    "fair": null,
    "real": null,
    "combos": 20,
