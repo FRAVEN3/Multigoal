@@ -33058,6 +33058,42 @@
    ],
    "created": "2026-12-22",
    "status": "IN CORSO"
+  },
+  {
+   "id": "300b433692",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "2666f896",
+     "lg": "G1",
+     "date": "2026-12-23",
+     "time": "18:00",
+     "home": "Olympiakos",
+     "away": "AEK",
+     "markets": [
+      "SC_297754"
+     ],
+     "name": "Segna Zini (AEK)",
+     "p": 0.2993,
+     "fair": 3.34,
+     "min_odds": 3.51,
+     "real": null
+    }
+   ],
+   "prob": 0.2993,
+   "fair": 3.34,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-23",
+   "status": "IN CORSO"
   }
  ]
 }
