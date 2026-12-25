@@ -33250,9 +33250,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33334,9 +33334,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33370,10 +33370,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
+    "menu",
     "stagione",
-    "menu"
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33407,9 +33407,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33443,9 +33443,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33479,9 +33479,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33515,9 +33515,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33567,9 +33567,9 @@
    "real": 3.32,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33603,9 +33603,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33639,9 +33639,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33675,9 +33675,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33711,9 +33711,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33747,9 +33747,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33801,9 +33801,9 @@
    "real": null,
    "combos": 4,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33837,10 +33837,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
+    "menu",
     "stagione",
-    "menu"
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33874,9 +33874,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33910,10 +33911,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
+    "menu",
     "stagione",
-    "menu"
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33947,10 +33948,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
+    "menu",
     "stagione",
-    "menu"
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -33984,9 +33985,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -34036,9 +34037,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -34121,9 +34122,9 @@
    "combos": 6,
    "min_ok": 2,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -34238,9 +34239,9 @@
    "combos": 20,
    "min_ok": 3,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-24",
    "status": "IN CORSO"
@@ -34391,6 +34392,154 @@
     "menu"
    ],
    "created": "2026-12-24",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a2611b6144",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Doppia del giorno",
+   "descr": "Le due giocate più probabili dopo la singola",
+   "picks": [
+    {
+     "fx": "3f698a63",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Mantova",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8182,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    },
+    {
+     "fx": "1c028230",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Sudtirol",
+     "away": "Carrarese",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8182,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    }
+   ],
+   "prob": 0.6695,
+   "fair": 1.49,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-25",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "04805b346f",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a quota 3",
+   "descr": "Le fasce Multigol più sicure, quota equa più vicina a 3",
+   "picks": [
+    {
+     "fx": "fc004d39",
+     "lg": "I2",
+     "date": "2026-12-26",
+     "time": "16:15",
+     "home": "Avellino",
+     "away": "Juve Stabia",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8069,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    },
+    {
+     "fx": "b81826b7",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "16:15",
+     "home": "Cesena",
+     "away": "Pisa",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8069,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    },
+    {
+     "fx": "82eecd2b",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Verona",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8069,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    },
+    {
+     "fx": "0c48615d",
+     "lg": "E1",
+     "date": "2026-12-26",
+     "time": "15:00",
+     "home": "Preston",
+     "away": "Derby",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8066,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    },
+    {
+     "fx": "784a3b39",
+     "lg": "E0",
+     "date": "2026-12-26",
+     "time": "15:00",
+     "home": "Everton",
+     "away": "Sunderland",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.805,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    }
+   ],
+   "prob": 0.3411,
+   "fair": 2.93,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-25",
    "status": "IN CORSO"
   }
  ]
