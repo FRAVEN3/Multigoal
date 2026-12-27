@@ -34622,7 +34622,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "menu"
+    "affidabili",
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-26",
    "status": "IN CORSO"
@@ -34656,7 +34659,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "menu"
+    "affidabili",
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-26",
    "status": "IN CORSO"
@@ -34757,6 +34763,920 @@
     "menu"
    ],
    "created": "2026-12-26",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "82679433b5",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "3f698a63",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Mantova",
+     "away": "Padova",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8182,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    },
+    {
+     "fx": "1c028230",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Sudtirol",
+     "away": "Carrarese",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8182,
+     "fair": 1.22,
+     "min_odds": 1.28,
+     "real": null
+    },
+    {
+     "fx": "b81826b7",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "16:15",
+     "home": "Cesena",
+     "away": "Pisa",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8069,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    },
+    {
+     "fx": "82eecd2b",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Verona",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8069,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    }
+   ],
+   "prob": 0.4359,
+   "fair": 2.29,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "aae65f9fd6",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "288679d7",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "17:30",
+     "home": "Gent",
+     "away": "Antwerp",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "619d680e",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Catanzaro",
+     "away": "Empoli",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.803,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "e02e209a",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Virtus Entella",
+     "away": "Benevento",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.803,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "45abd842",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "11:30",
+     "home": "Modena",
+     "away": "Palermo",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7991,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.4142,
+   "fair": 2.41,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "01f5d2aeb7",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "82eecd2b",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Verona",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8069,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    }
+   ],
+   "prob": 0.8069,
+   "fair": 1.24,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "496cb6ea63",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "288679d7",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "17:30",
+     "home": "Gent",
+     "away": "Antwerp",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.8038,
+   "fair": 1.24,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "9a8c115dfc",
+   "kind": "multipla",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu multipla Under 2.5",
+   "descr": "Partite con media Batistuta bassa, quota ~2",
+   "picks": [
+    {
+     "fx": "1c028230",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Sudtirol",
+     "away": "Carrarese",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5801,
+     "fair": 1.72,
+     "min_odds": 1.81,
+     "real": 1.62
+    },
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5665,
+     "fair": 1.77,
+     "min_odds": 1.85,
+     "real": 1.7
+    }
+   ],
+   "prob": 0.3286,
+   "fair": 3.04,
+   "real": 2.75,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "90052d4d25",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "1c028230",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Sudtirol",
+     "away": "Carrarese",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6104,
+     "fair": 1.64,
+     "min_odds": 1.72,
+     "real": null
+    }
+   ],
+   "prob": 0.6104,
+   "fair": 1.64,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "887e4a5b1d",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "e3b37c93",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "15:00",
+     "home": "Genk",
+     "away": "Lommel SK",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6104,
+     "fair": 1.64,
+     "min_odds": 1.72,
+     "real": null
+    }
+   ],
+   "prob": 0.6104,
+   "fair": 1.64,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "597ffae6bf",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "f53c376d",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "18:15",
+     "home": "Mechelen",
+     "away": "Waregem",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.605,
+     "fair": 1.65,
+     "min_odds": 1.74,
+     "real": null
+    }
+   ],
+   "prob": 0.605,
+   "fair": 1.65,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "3169001ff1",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "0816e4b5",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Arezzo",
+     "away": "Vicenza",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.5995,
+     "fair": 1.67,
+     "min_odds": 1.75,
+     "real": null
+    }
+   ],
+   "prob": 0.5995,
+   "fair": 1.67,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "1c52380b7a",
+   "kind": "sistema",
+   "method": "RADUCIOIU",
+   "title": "Sistema Risultato Esatto 2 partite × 2 gruppi",
+   "descr": "4 colonne, come il foglio 'Contab Sistema RE'",
+   "picks": [
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5137,
+     "fair": 1.95,
+     "min_odds": 2.04,
+     "real": null
+    },
+    {
+     "fx": "1c028230",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Sudtirol",
+     "away": "Carrarese",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5228,
+     "fair": 1.91,
+     "min_odds": 2.01,
+     "real": null
+    }
+   ],
+   "prob": 0.2686,
+   "fair": 3.72,
+   "real": null,
+   "combos": 4,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e7956584e4",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "b81826b7",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "16:15",
+     "home": "Cesena",
+     "away": "Pisa",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4233,
+     "fair": 2.36,
+     "min_odds": 2.48,
+     "real": null
+    }
+   ],
+   "prob": 0.4233,
+   "fair": 2.36,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "4296ce59f7",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "532cd9dd",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "12:30",
+     "home": "Anderlecht",
+     "away": "St Truiden",
+     "markets": [
+      "SC_277376"
+     ],
+     "name": "Segna Adriano Bertaccini (Anderlecht)",
+     "p": 0.3878,
+     "fair": 2.58,
+     "min_odds": 2.71,
+     "real": null
+    }
+   ],
+   "prob": 0.3878,
+   "fair": 2.58,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "bf2a6d2c8d",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "d7d1b634",
+     "lg": "E0",
+     "date": "2026-12-27",
+     "time": "16:30",
+     "home": "Man United",
+     "away": "Nott'm Forest",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4899,
+     "fair": 2.04,
+     "min_odds": 2.14,
+     "real": null
+    },
+    {
+     "fx": "82eecd2b",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Verona",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.429,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    }
+   ],
+   "prob": 0.2102,
+   "fair": 4.76,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a0c867f37c",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "d7d1b634",
+     "lg": "E0",
+     "date": "2026-12-27",
+     "time": "16:30",
+     "home": "Man United",
+     "away": "Nott'm Forest",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4899,
+     "fair": 2.04,
+     "min_odds": 2.14,
+     "real": null
+    },
+    {
+     "fx": "82eecd2b",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Verona",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.429,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "SC_292268"
+     ],
+     "name": "Segna Borja Sainz (Porto)",
+     "p": 0.4289,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "b81826b7",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "16:15",
+     "home": "Cesena",
+     "away": "Pisa",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4233,
+     "fair": 2.36,
+     "min_odds": 2.48,
+     "real": null
+    }
+   ],
+   "prob": 0.5974,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "51b945bd97",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "d7d1b634",
+     "lg": "E0",
+     "date": "2026-12-27",
+     "time": "16:30",
+     "home": "Man United",
+     "away": "Nott'm Forest",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4899,
+     "fair": 2.04,
+     "min_odds": 2.14,
+     "real": null
+    },
+    {
+     "fx": "82eecd2b",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Verona",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.429,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "SC_292268"
+     ],
+     "name": "Segna Borja Sainz (Porto)",
+     "p": 0.4289,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "b81826b7",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "16:15",
+     "home": "Cesena",
+     "away": "Pisa",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4233,
+     "fair": 2.36,
+     "min_odds": 2.48,
+     "real": null
+    },
+    {
+     "fx": "532cd9dd",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "12:30",
+     "home": "Anderlecht",
+     "away": "St Truiden",
+     "markets": [
+      "SC_277376"
+     ],
+     "name": "Segna Adriano Bertaccini (Anderlecht)",
+     "p": 0.3878,
+     "fair": 2.58,
+     "min_odds": 2.71,
+     "real": null
+    },
+    {
+     "fx": "e3b37c93",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "15:00",
+     "home": "Genk",
+     "away": "Lommel SK",
+     "markets": [
+      "SC_358249"
+     ],
+     "name": "Segna Rafiu Durosinmi (Genk)",
+     "p": 0.3593,
+     "fair": 2.78,
+     "min_odds": 2.92,
+     "real": null
+    }
+   ],
+   "prob": 0.4966,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "92cd170c1a",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a quota 3",
+   "descr": "Le fasce Multigol più sicure, quota equa più vicina a 3",
+   "picks": [
+    {
+     "fx": "82eecd2b",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Verona",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8069,
+     "fair": 1.24,
+     "min_odds": 1.3,
+     "real": null
+    },
+    {
+     "fx": "288679d7",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "17:30",
+     "home": "Gent",
+     "away": "Antwerp",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8038,
+     "fair": 1.24,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "619d680e",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Catanzaro",
+     "away": "Empoli",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.803,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "e02e209a",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "14:00",
+     "home": "Virtus Entella",
+     "away": "Benevento",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.803,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "45abd842",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "11:30",
+     "home": "Modena",
+     "away": "Palermo",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7991,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.3342,
+   "fair": 2.99,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-27",
    "status": "IN CORSO"
   }
  ]
