@@ -34842,9 +34842,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -34926,9 +34926,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -34962,9 +34962,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -34998,9 +34998,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35050,9 +35050,9 @@
    "real": 2.75,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35086,9 +35086,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35122,9 +35122,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35158,9 +35158,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35194,9 +35194,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35248,9 +35248,9 @@
    "real": null,
    "combos": 4,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35284,9 +35284,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35320,9 +35320,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35372,9 +35372,9 @@
    "real": null,
    "combos": null,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35457,9 +35457,9 @@
    "combos": 6,
    "min_ok": 2,
    "set": [
-    "tutti",
     "affidabili",
-    "stagione"
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35671,6 +35671,275 @@
    ],
    "prob": 0.3342,
    "fair": 2.99,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "1f9ef98a55",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "d7d1b634",
+     "lg": "E0",
+     "date": "2026-12-27",
+     "time": "16:30",
+     "home": "Man United",
+     "away": "Nott'm Forest",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4899,
+     "fair": 2.04,
+     "min_odds": 2.14,
+     "real": null
+    },
+    {
+     "fx": "82eecd2b",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "home": "Sampdoria",
+     "away": "Verona",
+     "markets": [
+      "SC_236424"
+     ],
+     "name": "Segna Daniel Mosquera (Verona)",
+     "p": 0.429,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "SC_292268"
+     ],
+     "name": "Segna Borja Sainz (Porto)",
+     "p": 0.4289,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "b81826b7",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "16:15",
+     "home": "Cesena",
+     "away": "Pisa",
+     "markets": [
+      "SC_323973"
+     ],
+     "name": "Segna Cristian Shpendi (Cesena)",
+     "p": 0.4233,
+     "fair": 2.36,
+     "min_odds": 2.48,
+     "real": null
+    },
+    {
+     "fx": "532cd9dd",
+     "lg": "B1",
+     "date": "2026-12-27",
+     "time": "12:30",
+     "home": "Anderlecht",
+     "away": "St Truiden",
+     "markets": [
+      "SC_277376"
+     ],
+     "name": "Segna Adriano Bertaccini (Anderlecht)",
+     "p": 0.3878,
+     "fair": 2.58,
+     "min_odds": 2.71,
+     "real": null
+    },
+    {
+     "fx": "45abd842",
+     "lg": "I2",
+     "date": "2026-12-27",
+     "time": "11:30",
+     "home": "Modena",
+     "away": "Palermo",
+     "markets": [
+      "SC_252291"
+     ],
+     "name": "Segna Dennis Johnsen (Palermo)",
+     "p": 0.3529,
+     "fair": 2.83,
+     "min_odds": 2.98,
+     "real": null
+    }
+   ],
+   "prob": 0.4944,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "a8093946f9",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola del giorno",
+   "descr": "La giocata più sicura dei prossimi 2 giorni che paga almeno 1,25",
+   "picks": [
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7991,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    }
+   ],
+   "prob": 0.7991,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "ed9bcda3e2",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Doppia del giorno",
+   "descr": "Le due giocate più probabili dopo la singola",
+   "picks": [
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7943,
+     "fair": 1.26,
+     "min_odds": 1.32,
+     "real": null
+    },
+    {
+     "fx": "2af60a5b",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:00",
+     "home": "Maritimo",
+     "away": "Sp Braga",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7931,
+     "fair": 1.26,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.63,
+   "fair": 1.59,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "4daa172230",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Marcatore n.2",
+   "descr": "2° marcatore più probabile dei prossimi 2 giorni",
+   "picks": [
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "SC_5334947"
+     ],
+     "name": "Segna Barbero (Arouca)",
+     "p": 0.3233,
+     "fair": 3.09,
+     "min_odds": 3.25,
+     "real": null
+    }
+   ],
+   "prob": 0.3233,
+   "fair": 3.09,
+   "real": null,
+   "combos": null,
+   "set": [
+    "menu"
+   ],
+   "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "5ff79ee850",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Marcatore n.3",
+   "descr": "3° marcatore più probabile dei prossimi 2 giorni",
+   "picks": [
+    {
+     "fx": "2af60a5b",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:00",
+     "home": "Maritimo",
+     "away": "Sp Braga",
+     "markets": [
+      "SC_303808"
+     ],
+     "name": "Segna Pau Víctor (Sp Braga)",
+     "p": 0.3148,
+     "fair": 3.18,
+     "min_odds": 3.34,
+     "real": null
+    }
+   ],
+   "prob": 0.3148,
+   "fair": 3.18,
    "real": null,
    "combos": null,
    "set": [
