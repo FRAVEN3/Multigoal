@@ -35825,7 +35825,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "menu"
+    "affidabili",
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35909,7 +35912,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "menu"
+    "affidabili",
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
    "status": "IN CORSO"
@@ -35943,9 +35949,383 @@
    "real": null,
    "combos": null,
    "set": [
-    "menu"
+    "affidabili",
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-27",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "b58ec77d1c",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7991,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7943,
+     "fair": 1.26,
+     "min_odds": 1.32,
+     "real": null
+    },
+    {
+     "fx": "2af60a5b",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:00",
+     "home": "Maritimo",
+     "away": "Sp Braga",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7931,
+     "fair": 1.26,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.5034,
+   "fair": 1.99,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione",
+    "menu"
+   ],
+   "created": "2026-12-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "402ab7c262",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7943,
+     "fair": 1.26,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.7943,
+   "fair": 1.26,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "889c85eefa",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "2af60a5b",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:00",
+     "home": "Maritimo",
+     "away": "Sp Braga",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7931,
+     "fair": 1.26,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.7931,
+   "fair": 1.26,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "986a832deb",
+   "kind": "multipla",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu multipla Under 2.5",
+   "descr": "Partite con media Batistuta bassa, quota ~2",
+   "picks": [
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.5665,
+     "fair": 1.77,
+     "min_odds": 1.85,
+     "real": 1.7
+    },
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "U25"
+     ],
+     "name": "Under 2.5",
+     "p": 0.4544,
+     "fair": 2.2,
+     "min_odds": 2.31,
+     "real": 3.15
+    }
+   ],
+   "prob": 0.2574,
+   "fair": 3.88,
+   "real": 5.35,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "add4105806",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.5961,
+     "fair": 1.68,
+     "min_odds": 1.76,
+     "real": null
+    }
+   ],
+   "prob": 0.5961,
+   "fair": 1.68,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "318b7abdaf",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "2af60a5b",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:00",
+     "home": "Maritimo",
+     "away": "Sp Braga",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.5912,
+     "fair": 1.69,
+     "min_odds": 1.78,
+     "real": null
+    }
+   ],
+   "prob": 0.5912,
+   "fair": 1.69,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "d7bf706a56",
+   "kind": "sistema",
+   "method": "RADUCIOIU",
+   "title": "Sistema Risultato Esatto 2 partite × 2 gruppi",
+   "descr": "4 colonne, come il foglio 'Contab Sistema RE'",
+   "picks": [
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5137,
+     "fair": 1.95,
+     "min_odds": 2.04,
+     "real": null
+    },
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.4994,
+     "fair": 2.0,
+     "min_odds": 2.1,
+     "real": null
+    }
+   ],
+   "prob": 0.2565,
+   "fair": 3.9,
+   "real": null,
+   "combos": 4,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-28",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "e9e73d4d47",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "d9e10b5e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "20:45",
+     "home": "Porto",
+     "away": "Nacional",
+     "markets": [
+      "SC_292268"
+     ],
+     "name": "Segna Borja Sainz (Porto)",
+     "p": 0.4289,
+     "fair": 2.33,
+     "min_odds": 2.45,
+     "real": null
+    },
+    {
+     "fx": "df5afd2e",
+     "lg": "P1",
+     "date": "2026-12-28",
+     "time": "18:45",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "markets": [
+      "SC_5334947"
+     ],
+     "name": "Segna Barbero (Arouca)",
+     "p": 0.3233,
+     "fair": 3.09,
+     "min_odds": 3.25,
+     "real": null
+    }
+   ],
+   "prob": 0.1387,
+   "fair": 7.21,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-28",
    "status": "IN CORSO"
   }
  ]
