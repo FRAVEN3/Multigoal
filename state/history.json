@@ -37879,7 +37879,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "menu"
+    "affidabili",
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-29",
    "status": "IN CORSO"
@@ -37963,7 +37966,10 @@
    "real": null,
    "combos": null,
    "set": [
-    "menu"
+    "affidabili",
+    "menu",
+    "stagione",
+    "tutti"
    ],
    "created": "2026-12-29",
    "status": "IN CORSO"
@@ -38064,6 +38070,826 @@
     "menu"
    ],
    "created": "2026-12-29",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "9d4067ad17",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #1",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "30a1471e",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.8019,
+     "fair": 1.25,
+     "min_odds": 1.31,
+     "real": null
+    },
+    {
+     "fx": "3815e72a",
+     "lg": "P1",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Estoril",
+     "away": "Alverca",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7981,
+     "fair": 1.25,
+     "min_odds": 1.32,
+     "real": null
+    },
+    {
+     "fx": "f7a1c04c",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Coventry",
+     "away": "Brentford",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7977,
+     "fair": 1.25,
+     "min_odds": 1.32,
+     "real": null
+    },
+    {
+     "fx": "2ee8a631",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Man United",
+     "away": "Sunderland",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7977,
+     "fair": 1.25,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.4072,
+   "fair": 2.46,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "27b63dfc21",
+   "kind": "multipla",
+   "method": "MULTIGOL",
+   "title": "Multigol a raddoppio #2",
+   "descr": "Le fasce Multigol più sicure fino a quota ~2",
+   "picks": [
+    {
+     "fx": "d78d91a2",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Newcastle",
+     "away": "Nott'm Forest",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7977,
+     "fair": 1.25,
+     "min_odds": 1.32,
+     "real": null
+    },
+    {
+     "fx": "e5e0eac1",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7857,
+     "fair": 1.27,
+     "min_odds": 1.34,
+     "real": null
+    },
+    {
+     "fx": "427f5dcd",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Ipswich",
+     "away": "Chelsea",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.774,
+     "fair": 1.29,
+     "min_odds": 1.36,
+     "real": null
+    }
+   ],
+   "prob": 0.4851,
+   "fair": 2.06,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "6813771014",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "3815e72a",
+     "lg": "P1",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Estoril",
+     "away": "Alverca",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7981,
+     "fair": 1.25,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.7981,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "70db5999fc",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "f7a1c04c",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Coventry",
+     "away": "Brentford",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7977,
+     "fair": 1.25,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.7977,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "ce0bd51124",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "2ee8a631",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Man United",
+     "away": "Sunderland",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7977,
+     "fair": 1.25,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.7977,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "123a02f398",
+   "kind": "singola",
+   "method": "MULTIGOL",
+   "title": "Singola Multigol",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "d78d91a2",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Newcastle",
+     "away": "Nott'm Forest",
+     "markets": [
+      "MG14"
+     ],
+     "name": "Multigol 1-4",
+     "p": 0.7977,
+     "fair": 1.25,
+     "min_odds": 1.32,
+     "real": null
+    }
+   ],
+   "prob": 0.7977,
+   "fair": 1.25,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "699a31f0bd",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "3815e72a",
+     "lg": "P1",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Estoril",
+     "away": "Alverca",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6089,
+     "fair": 1.64,
+     "min_odds": 1.72,
+     "real": null
+    }
+   ],
+   "prob": 0.6089,
+   "fair": 1.64,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "1845aad7ce",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "e5e0eac1",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.6072,
+     "fair": 1.65,
+     "min_odds": 1.73,
+     "real": null
+    }
+   ],
+   "prob": 0.6072,
+   "fair": 1.65,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "76a251b1f9",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "30a1471e",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.5926,
+     "fair": 1.69,
+     "min_odds": 1.77,
+     "real": null
+    }
+   ],
+   "prob": 0.5926,
+   "fair": 1.69,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "8678e9fe48",
+   "kind": "singola",
+   "method": "RADUCIOIU",
+   "title": "Raducioiu: NG 1°T + NG 2°T",
+   "descr": "",
+   "picks": [
+    {
+     "fx": "2ee8a631",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Man United",
+     "away": "Sunderland",
+     "markets": [
+      "RAD"
+     ],
+     "name": "NG-NG nei due tempi (Raducioiu)",
+     "p": 0.5926,
+     "fair": 1.69,
+     "min_odds": 1.77,
+     "real": null
+    }
+   ],
+   "prob": 0.5926,
+   "fair": 1.69,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "aa077bfdc7",
+   "kind": "sistema",
+   "method": "RADUCIOIU",
+   "title": "Sistema Risultato Esatto 2 partite × 2 gruppi",
+   "descr": "4 colonne, come il foglio 'Contab Sistema RE'",
+   "picks": [
+    {
+     "fx": "f7a1c04c",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Coventry",
+     "away": "Brentford",
+     "markets": [
+      "RE_X",
+      "RE_C"
+     ],
+     "name": "Ris. esatto 0-0 / 1-1 / 2-2 oppure Ris. esatto 1-0 / 2-0 / 2-1",
+     "p": 0.4898,
+     "fair": 2.04,
+     "min_odds": 2.14,
+     "real": null
+    },
+    {
+     "fx": "3815e72a",
+     "lg": "P1",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Estoril",
+     "away": "Alverca",
+     "markets": [
+      "RE_C",
+      "RE_X"
+     ],
+     "name": "Ris. esatto 1-0 / 2-0 / 2-1 oppure Ris. esatto 0-0 / 1-1 / 2-2",
+     "p": 0.5153,
+     "fair": 1.94,
+     "min_odds": 2.04,
+     "real": null
+    }
+   ],
+   "prob": 0.2524,
+   "fair": 3.96,
+   "real": null,
+   "combos": 4,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "3a44120f78",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "e5e0eac1",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "markets": [
+      "SC_308524"
+     ],
+     "name": "Segna Nicolas Jackson (Aston Villa)",
+     "p": 0.3337,
+     "fair": 3.0,
+     "min_odds": 3.15,
+     "real": null
+    }
+   ],
+   "prob": 0.3337,
+   "fair": 3.0,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "06898f4047",
+   "kind": "singola",
+   "method": "MARCATORI",
+   "title": "Singola marcatore",
+   "descr": "Il marcatore più probabile di una partita",
+   "picks": [
+    {
+     "fx": "d78d91a2",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Newcastle",
+     "away": "Nott'm Forest",
+     "markets": [
+      "SC_243386"
+     ],
+     "name": "Segna Harvey Barnes (Newcastle)",
+     "p": 0.2929,
+     "fair": 3.41,
+     "min_odds": 3.58,
+     "real": null
+    }
+   ],
+   "prob": 0.2929,
+   "fair": 3.41,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "96169fe244",
+   "kind": "multipla",
+   "method": "MARCATORI",
+   "title": "Doppia marcatori",
+   "descr": "I due marcatori più probabili, in partite diverse",
+   "picks": [
+    {
+     "fx": "2ee8a631",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Man United",
+     "away": "Sunderland",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4839,
+     "fair": 2.07,
+     "min_odds": 2.17,
+     "real": null
+    },
+    {
+     "fx": "427f5dcd",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Ipswich",
+     "away": "Chelsea",
+     "markets": [
+      "SC_284960"
+     ],
+     "name": "Segna João Pedro (Chelsea)",
+     "p": 0.4178,
+     "fair": 2.39,
+     "min_odds": 2.51,
+     "real": null
+    }
+   ],
+   "prob": 0.2022,
+   "fair": 4.95,
+   "real": null,
+   "combos": null,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "16f94988b3",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 2 su 4",
+   "descr": "Basta che segnino 2 giocatori su 4: 6 colonne",
+   "picks": [
+    {
+     "fx": "2ee8a631",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Man United",
+     "away": "Sunderland",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4839,
+     "fair": 2.07,
+     "min_odds": 2.17,
+     "real": null
+    },
+    {
+     "fx": "427f5dcd",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Ipswich",
+     "away": "Chelsea",
+     "markets": [
+      "SC_284960"
+     ],
+     "name": "Segna João Pedro (Chelsea)",
+     "p": 0.4178,
+     "fair": 2.39,
+     "min_odds": 2.51,
+     "real": null
+    },
+    {
+     "fx": "3815e72a",
+     "lg": "P1",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Estoril",
+     "away": "Alverca",
+     "markets": [
+      "SC_329667"
+     ],
+     "name": "Segna Dawda Camara (Alverca)",
+     "p": 0.3514,
+     "fair": 2.85,
+     "min_odds": 2.99,
+     "real": null
+    },
+    {
+     "fx": "e5e0eac1",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "markets": [
+      "SC_308524"
+     ],
+     "name": "Segna Nicolas Jackson (Aston Villa)",
+     "p": 0.3337,
+     "fair": 3.0,
+     "min_odds": 3.15,
+     "real": null
+    }
+   ],
+   "prob": 0.5198,
+   "fair": null,
+   "real": null,
+   "combos": 6,
+   "min_ok": 2,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
+   "status": "IN CORSO"
+  },
+  {
+   "id": "0234f70b5e",
+   "kind": "sistema",
+   "method": "MARCATORI",
+   "title": "Sistema marcatori 3 su 6",
+   "descr": "Basta che segnino 3 giocatori su 6: 20 colonne",
+   "picks": [
+    {
+     "fx": "2ee8a631",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Man United",
+     "away": "Sunderland",
+     "markets": [
+      "SC_253989"
+     ],
+     "name": "Segna Erling Haaland (Man United)",
+     "p": 0.4839,
+     "fair": 2.07,
+     "min_odds": 2.17,
+     "real": null
+    },
+    {
+     "fx": "427f5dcd",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Ipswich",
+     "away": "Chelsea",
+     "markets": [
+      "SC_284960"
+     ],
+     "name": "Segna João Pedro (Chelsea)",
+     "p": 0.4178,
+     "fair": 2.39,
+     "min_odds": 2.51,
+     "real": null
+    },
+    {
+     "fx": "3815e72a",
+     "lg": "P1",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Estoril",
+     "away": "Alverca",
+     "markets": [
+      "SC_329667"
+     ],
+     "name": "Segna Dawda Camara (Alverca)",
+     "p": 0.3514,
+     "fair": 2.85,
+     "min_odds": 2.99,
+     "real": null
+    },
+    {
+     "fx": "e5e0eac1",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "20:15",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "markets": [
+      "SC_308524"
+     ],
+     "name": "Segna Nicolas Jackson (Aston Villa)",
+     "p": 0.3337,
+     "fair": 3.0,
+     "min_odds": 3.15,
+     "real": null
+    },
+    {
+     "fx": "d78d91a2",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Newcastle",
+     "away": "Nott'm Forest",
+     "markets": [
+      "SC_243386"
+     ],
+     "name": "Segna Harvey Barnes (Newcastle)",
+     "p": 0.2929,
+     "fair": 3.41,
+     "min_odds": 3.58,
+     "real": null
+    },
+    {
+     "fx": "9a0ec77f",
+     "lg": "E0",
+     "date": "2026-12-30",
+     "time": "19:30",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "markets": [
+      "SC_243364"
+     ],
+     "name": "Segna Marcus Tavernier (Bournemouth)",
+     "p": 0.2784,
+     "fair": 3.59,
+     "min_odds": 3.77,
+     "real": null
+    }
+   ],
+   "prob": 0.3715,
+   "fair": null,
+   "real": null,
+   "combos": 20,
+   "min_ok": 3,
+   "set": [
+    "tutti",
+    "affidabili",
+    "stagione"
+   ],
+   "created": "2026-12-30",
    "status": "IN CORSO"
   }
  ]
